@@ -1,6 +1,6 @@
 # Citation and contributors
 
-*Biophysical modeling reveals how recording geometry shapes representations of cortical activity.* Journal of Neural Engineering, manuscript JNE-111666, provisionally accepted for publication.
+Díaz-Montiel AA, Willis JA, Unal G, Abrego AM, Kajikawa Y, Mosher JC, Schroeder CE, Dura-Bernal S, Seymour JP, Neymotin SA. *Biophysical modeling reveals how recording geometry shapes representations of cortical activity.* Journal of Neural Engineering, manuscript JNE-111666, provisionally accepted for publication.
 
 ## Prior model
 
