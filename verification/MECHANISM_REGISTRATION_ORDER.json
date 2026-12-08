@@ -1,0 +1,453 @@
+{
+  "schema": "historical_mechanism_registration_order_v1",
+  "historical_library_sha256": "28319b05ea315264ddccb73b2c1d13ff043033587bdedd55f9e3fe2252860aff",
+  "historical_mod_func_cpp_sha256": "7dabc20566894fd73fc110bb38afea041e76e03d579b89eca20a941c5f283598",
+  "order_audit_sha256": "a8f8ef1437721f7c7ef21d10247b545c0facc153401e4e4788b30ce9d2448e54",
+  "entries": [
+    {
+      "filename": "APCounter2.mod",
+      "sha256": "ec38701e4fbde5dbe67c75386b602cd89a5f9f61175151c45ee68cb2cf38b6d9"
+    },
+    {
+      "filename": "ar_traub.mod",
+      "sha256": "a3f0220d63595842246eda7730d72b23bd11c71c9dd7cf52f9e67515a9f2ab03"
+    },
+    {
+      "filename": "beforestep_py.mod",
+      "sha256": "9066073582f549d348df8162482da660ee73366e2517eb75c615bc344f5ff5ba"
+    },
+    {
+      "filename": "CA1ika.mod",
+      "sha256": "7dce6af9c4d2bf0ef9d9e9732f72ebc309c190b54e130452eb48d9f3c581a833"
+    },
+    {
+      "filename": "CA1ikdr.mod",
+      "sha256": "0ad8b6df6b4c8390906d73481727873512c6f7ed7c8f451a3ce16eb77942d6c4"
+    },
+    {
+      "filename": "CA1ina.mod",
+      "sha256": "23d2239a2400c655d70cb692c8bac0a8565fd63998366da51e50c3c32080fb8c"
+    },
+    {
+      "filename": "cadad.mod",
+      "sha256": "1774a1e58f5aa3061049244c48e91dcee144236f76551d3fdf8864f855156277"
+    },
+    {
+      "filename": "cadecay_destexhe.mod",
+      "sha256": "f930f5f422d955b98dca9ac5ab0d6ae3a511f1b50dc4d6ea6c3d26d771c55a3d"
+    },
+    {
+      "filename": "cad.mod",
+      "sha256": "e16e3ca977e7a3fdab7732ef9e81abde92acead0a9e8c88d0c851381edaa9e02"
+    },
+    {
+      "filename": "Cadynamics.mod",
+      "sha256": "170bcba649bc536b05dbf3d957699156864259dbad75274d296847d3c6fb1521"
+    },
+    {
+      "filename": "cadyn.mod",
+      "sha256": "0edaa1db5dc4aab40132231d0a09fb95935870c18f66e1359d4eb6ec579c2b35"
+    },
+    {
+      "filename": "cagk.mod",
+      "sha256": "869b219257f0053c7ae09c6270855077f172e9dd7b03860cb0594de9777c5ef1"
+    },
+    {
+      "filename": "cal_mh.mod",
+      "sha256": "1a1ac9b8eff995897db27cb18b9f8e4ef87cccaa418b7d362d5422106fec9942"
+    },
+    {
+      "filename": "cal_mig.mod",
+      "sha256": "34b324d7e6b5f8cc0b0d949252b0b67a9ce991fe0bd3885603b188bd12841272"
+    },
+    {
+      "filename": "cancr.mod",
+      "sha256": "2785d88485337009abb21d828971eff3a5f1c92afb62772d4bdb1c17fbb55856"
+    },
+    {
+      "filename": "canin.mod",
+      "sha256": "78c0218f4dd0f6b48d8b63ec80bd72f5d21b8ece0ef71381375871500649195f"
+    },
+    {
+      "filename": "can_mig.mod",
+      "sha256": "f81892e24dee6bfa6d99f7ecf71db1c37c661e06bbe0527079a7c664c1abeef6"
+    },
+    {
+      "filename": "caolmw.mod",
+      "sha256": "04aa7d9d1466c25f161590df84ca7d08f6ee8fe69cc0b87887359625b24323db"
+    },
+    {
+      "filename": "capr.mod",
+      "sha256": "5b140e33198693253c278bc0a429041603b8ed6cde3fb979d86d882880421a50"
+    },
+    {
+      "filename": "catcb.mod",
+      "sha256": "23a33207aa8a7b102ab98b4ac9c13eff30e0814654add44703843038c6e06402"
+    },
+    {
+      "filename": "cat_mig.mod",
+      "sha256": "27033ef146138fc8c32c941eeacd3ce2855bf7dd1ad0063b947668996eaf6dc1"
+    },
+    {
+      "filename": "cat_traub.mod",
+      "sha256": "b86d390b08108e2e11c1da1df49bcdc792387e47840d31ac87521cbb166cc4f0"
+    },
+    {
+      "filename": "ch_CavL.mod",
+      "sha256": "464f8fb4dd4bbf514be7ad0ac7ee3f450061aaccc56e7b7fb0a9dc7738c52088"
+    },
+    {
+      "filename": "ch_CavN.mod",
+      "sha256": "305a5809420f6e0b78df32ddeb593905b042af7a26b98d215576d294d9823eee"
+    },
+    {
+      "filename": "ch_KCaS.mod",
+      "sha256": "7efc5e6f4ccb51d47ae4f2230933d780129ae2b8e4d05e8b82e25c2db1cd3e5f"
+    },
+    {
+      "filename": "ch_Kdrfastngf.mod",
+      "sha256": "6c622be514380b84ce3b6ded73830441d0e2c5b74f475017331e00fd48d21c3c"
+    },
+    {
+      "filename": "ch_KvAngf.mod",
+      "sha256": "ec177bba7cbd2d03af237197f6fcb38e23800d61aa981de90c8d8008a57662cd"
+    },
+    {
+      "filename": "ch_KvCaB.mod",
+      "sha256": "3885d758d6e9727bd7fafbc117e7d8ec8363416fd4a450285cb6bab6a7754524"
+    },
+    {
+      "filename": "ch_leak.mod",
+      "sha256": "d93174b2820f54c6d66e0df4d71e66e7a31df43e0747c7b5fa8eaa9b1e770871"
+    },
+    {
+      "filename": "ch_Navngf.mod",
+      "sha256": "17f97d810280dafd091ec0d68a1c0160fff328ecf38eb19fdcf145f25dd552e6"
+    },
+    {
+      "filename": "cp2.mod",
+      "sha256": "1d1be7b3a4876efa629e77e313a3da15783625ad2a246eab2713fbf130b67203"
+    },
+    {
+      "filename": "cp.mod",
+      "sha256": "ca51d4c4487d3c0eddcb315b6f3b42eb4002979711b27aadc7afd4b4f48d8659"
+    },
+    {
+      "filename": "DynamicNetStim.mod",
+      "sha256": "244e33b1a792ab0dfde6f8e72b0580e23d4184523fc8a03dc737c7055884a7e0"
+    },
+    {
+      "filename": "gabab.mod",
+      "sha256": "4bfe42cdd75be08fb42906671d4a7d8bd93f5b8f17438d0bf2e3efd6fa851776"
+    },
+    {
+      "filename": "h_BS.mod",
+      "sha256": "add7628e9887b7ec3bed118de1714e39f203819c4e202b8c98dec84511a535ed"
+    },
+    {
+      "filename": "HH2.mod",
+      "sha256": "df20a052767d793a5248cb9df570637510e822807d76c49a46ae80a78a37795a"
+    },
+    {
+      "filename": "h_harnett.mod",
+      "sha256": "4da99b7efeb2ca621effbd253b83de77c7e4ac65f79788d0ec83ad13f0c47370"
+    },
+    {
+      "filename": "HH_traub.mod",
+      "sha256": "d82e2138f9850165db44d7f6b3f6504afe32c2be4dee8042b7ae37c88a806af1"
+    },
+    {
+      "filename": "hin.mod",
+      "sha256": "6b8721bed869eab6f25a737fc2b3289f3b6a08b9fa6724f2c81d341adb8854f7"
+    },
+    {
+      "filename": "h_kole.mod",
+      "sha256": "cb67fe12c02c0bb8beccfff7d4f1a3fdb7022800ca315e66d745c16698d373a9"
+    },
+    {
+      "filename": "h_migliore.mod",
+      "sha256": "9a78cf65f9608e85f82bbb29fc12ca7b4a00f3ace07698678999da52fe414485"
+    },
+    {
+      "filename": "htc.mod",
+      "sha256": "33e8579c5f576f190a00cfbaa1bb071357d68decec48176661396c25b45f0fee"
+    },
+    {
+      "filename": "Iahp.mod",
+      "sha256": "48a8021b432445a390115b700bbdeccae55a09b989f23565b3d1d323ae26ef0a"
+    },
+    {
+      "filename": "ICal.mod",
+      "sha256": "a5afbdec162a9d79cad443bd21a042325a8461ab5039ff40615e5c06b8268416"
+    },
+    {
+      "filename": "Ican.mod",
+      "sha256": "42fbb6214e531c070c689ecdff8bbcb48f10974dbd9a579bf5d5ef94c51cfc32"
+    },
+    {
+      "filename": "ican_sidi.mod",
+      "sha256": "7dd47ccf29d4dfd1fd0cc2b7ef1d1ad8f527b70631beb10ae7065f48d5e4a77a"
+    },
+    {
+      "filename": "icaolmw.mod",
+      "sha256": "c454ac018c935ed8bb294e9478cbb8fae88a473850ae3ebc305730063840d8bf"
+    },
+    {
+      "filename": "icapr.mod",
+      "sha256": "efe2633fc4d29de8e18b3e199e1f71b894444270a62d0fefa76655882e9cd8ce"
+    },
+    {
+      "filename": "iccr.mod",
+      "sha256": "1b4b717df31fa39c87f85ab2139bb9347863420842ec7f0fb6a68d8d75855740"
+    },
+    {
+      "filename": "IC.mod",
+      "sha256": "6c1e3f876b6551b521af36928144890ca87a406045c894ac2e078bd3e89372d0"
+    },
+    {
+      "filename": "iconc_Ca.mod",
+      "sha256": "b8120de08a892e20d2f668249c155d325bfbe93a0a2b6285fd11eaaa4e357846"
+    },
+    {
+      "filename": "iholmkop.mod",
+      "sha256": "281fc6ba21e29722e1973103e64a175eb858b9899729cccd6b73aa2fda1a087c"
+    },
+    {
+      "filename": "iholmw.mod",
+      "sha256": "2cd89524cdfc144e9d78403c61ad6df1423028044e64b19d09b2ba49eba78249"
+    },
+    {
+      "filename": "ihpyrkop.mod",
+      "sha256": "ee332c6027999c595421e38c31bd46a0d3d099f12c1c2fc1270617ad0aa8a996"
+    },
+    {
+      "filename": "IKM.mod",
+      "sha256": "aeee8af9321cc1eb5e748b19f6b9bd5486054e529a2252a9537a59c16004700f"
+    },
+    {
+      "filename": "ikscr.mod",
+      "sha256": "e0b221722a2b7b414b8351dd525f4dfc1f47262e743d415b52603cc9d0fe1525"
+    },
+    {
+      "filename": "IKsin.mod",
+      "sha256": "a35c6b2c1ea09c7d1a1e1b3e267d4f5e9df7cdd54849d5aeb3b616849a29242d"
+    },
+    {
+      "filename": "IL_gutnick.mod",
+      "sha256": "5572a50f3107d5e922e41e2a823964c6b26898e002e4e571ac1f7f677c6216b3"
+    },
+    {
+      "filename": "IL.mod",
+      "sha256": "4b93708efcd0444e8bf5db64108f3ee64aca55c6cc768d408d2e3219cb2de087"
+    },
+    {
+      "filename": "IM_cortex.mod",
+      "sha256": "64f93e51d51a83c38f3d34e5af5864c462d2257b56e0ea189c46a6d47c25efb7"
+    },
+    {
+      "filename": "ipulse3.mod",
+      "sha256": "2030ca115cee73d030752189aec7a2cbd91dc2f9c502a40574df3775522d2da1"
+    },
+    {
+      "filename": "IT2.mod",
+      "sha256": "1a4bc4226a960c799fc251c4486e5b7811c5c8d3648787da0d1f5a6a54296629"
+    },
+    {
+      "filename": "IT.mod",
+      "sha256": "2eb37dc7b60dfb3f0465303b6fbe3b78226f2479ca4d2542b7530cb802af43f2"
+    },
+    {
+      "filename": "kahppr.mod",
+      "sha256": "99adf8c5c65dc95528c6e7accccc70b2bbc864ca1bdc25f00dc6c382f9db000e"
+    },
+    {
+      "filename": "kaolmkop.mod",
+      "sha256": "b0e883cbc775d7a04066413b747455309a61f0256327e5c708840740cff4337c"
+    },
+    {
+      "filename": "kap_BS.mod",
+      "sha256": "5d35229d4fbf880969d89e4cdf2dbb1d5f17483193562453684e7ef32ea82afa"
+    },
+    {
+      "filename": "kapcb.mod",
+      "sha256": "dae40deecadd96c09fb14a3d5cf177cc464874ba17418781796a7d27868324fc"
+    },
+    {
+      "filename": "kapin.mod",
+      "sha256": "bfb3472d9c6b26b3e244a542bfcf3c355dd384232bfb180a83dbcf4f8b73b09d"
+    },
+    {
+      "filename": "kapyrkop.mod",
+      "sha256": "def2c42a25526fa79eaea9a10d1c64198f5a0e48bc213e6d8c8f3ef88791763f"
+    },
+    {
+      "filename": "kBK.mod",
+      "sha256": "7dea78c7537f92c5b8c8bfae0bcbfd814ddbbd78f0807938bfe05158dc19e377"
+    },
+    {
+      "filename": "kca.mod",
+      "sha256": "7ca4e3cc1f6bcad0492e44026a29d34d00f28305a04d8fd5a6f4a0801b8da718"
+    },
+    {
+      "filename": "kcaolmw.mod",
+      "sha256": "7fe28713efe3dd8048795f79a29bc7f8726569de23fcfab9f457be905caedb6d"
+    },
+    {
+      "filename": "kcpr.mod",
+      "sha256": "f7ac636c902392dc2c7019242584010ab7d7aa3204e74699e0636256e91e8aa8"
+    },
+    {
+      "filename": "kctin.mod",
+      "sha256": "c830fdca791402dee6f12763e1e63b9d60833110b0501665a55027a1c5282d45"
+    },
+    {
+      "filename": "kdmc_BS.mod",
+      "sha256": "7e7635f2b94aaeac22969f317d9ca745985744f49ad03cf9d951c2f1b52ac45c"
+    },
+    {
+      "filename": "kdr2_orig.mod",
+      "sha256": "318f856f008eaeada2367ff4fc16ae2a196ef70c77780d72b6eafcc5bdf4328b"
+    },
+    {
+      "filename": "kdr_BS.mod",
+      "sha256": "9520f4db4995e13e685b8ccb9af707d742c64517af1d18797934263863ffca92"
+    },
+    {
+      "filename": "kdrbwb.mod",
+      "sha256": "31b3c58ad3b54ea36083da3c54b7cf7a73e88b8dbfb135456c56dd992b6e77a4"
+    },
+    {
+      "filename": "kdrcr.mod",
+      "sha256": "137ee80e0fa51ad3511a210e8485161ce542874958abbda0f9a2f4a35c3b292e"
+    },
+    {
+      "filename": "kdrin.mod",
+      "sha256": "b8d235c3fbaee15a2a4b257dc5914fdf149b8805cac657ace7829a79868dcd17"
+    },
+    {
+      "filename": "kdrolmkop.mod",
+      "sha256": "5f47853f1192e94c5fa3bbc3a0767fbde14106d336b64c0dfdbf193189087689"
+    },
+    {
+      "filename": "kdrpr.mod",
+      "sha256": "269864dd3d750ee4ca082cb4a362e71e90ccbbd4e084842ee30b68d32d4330ad"
+    },
+    {
+      "filename": "kdrpyrkop.mod",
+      "sha256": "a6abdf376bddfe1d23fdfa1d0d5107d4876f2434e1bd6805b348891dfd0e5603"
+    },
+    {
+      "filename": "kl.mod",
+      "sha256": "2fd5a75a1ed1d2717b8a4107be809690e3cbf2205ba6a623295a94220d9fbf48"
+    },
+    {
+      "filename": "km.mod",
+      "sha256": "fc13da2096a4ca2783c5c801c31c9be48e9090013e9942d41de37372e7251278"
+    },
+    {
+      "filename": "kv.mod",
+      "sha256": "7162ee88b7a86a91140d614692530214f95fb5d613d0167a8c4f2b6e908d8e2c"
+    },
+    {
+      "filename": "MyExp2SynAlpha.mod",
+      "sha256": "e5bb8803827285ac0abef4a81fc5e16b17d684a9a78f587a3504c0c5764fbd2b"
+    },
+    {
+      "filename": "MyExp2SynBB.mod",
+      "sha256": "6bdccf27fb1778051788920261ea6263d85aaf1240563cf9f1b90ed2ef0b19e7"
+    },
+    {
+      "filename": "my_exp2syn.mod",
+      "sha256": "ed09c01a63739f8405e63213449fd29a4c94ae930cf2d3378af4272c240b1b35"
+    },
+    {
+      "filename": "MyExp2SynNMDABB.mod",
+      "sha256": "27546072fd75f12b72755b27916b2d5eea56b8af2fa96bd665bbe00cf4395518"
+    },
+    {
+      "filename": "na_2.mod",
+      "sha256": "f6adbc1e40caa7098a9be9e2c68c4919057d1b15b0d18cc488d34655c9e0c8d2"
+    },
+    {
+      "filename": "naf2.mod",
+      "sha256": "e6d3c87ab10987459564c6f785de0e2fb7fb07eb10c02c81083f629e774dbd10"
+    },
+    {
+      "filename": "nafbwb.mod",
+      "sha256": "8aeb9d44e0c574a4970343044bd918d9c0cd617d6033ffa7c24becc53bc96b3e"
+    },
+    {
+      "filename": "nafcr.mod",
+      "sha256": "eec9890c1823b96f5dd58ffcbca71f0c0714a628cc08524a98242b39f9aa87d6"
+    },
+    {
+      "filename": "nafolmkop.mod",
+      "sha256": "71c0575aa18750c88c4c5996b3f5c13c4f47560d55033c682320f7a4b22b95c4"
+    },
+    {
+      "filename": "nafpr.mod",
+      "sha256": "171f957b53a726eae6dcdd6f3da556c2238f2a48b970957ea12dde850b0c688e"
+    },
+    {
+      "filename": "nafpyrkop.mod",
+      "sha256": "9cd61a9baefde822702d536ea5aa301fcf4264699c45c7dca7000efec12bf16b"
+    },
+    {
+      "filename": "nafx.mod",
+      "sha256": "9c6a470e4c67117082fb5d7f4cbf53edc066d2273b4d22eeeb5cdf4e3d15c2ff"
+    },
+    {
+      "filename": "nap_sidi.mod",
+      "sha256": "5a02fa1cb70186e13b1fe4167fc164b2243d5eb5d7de1d33c8b1f6f19f4777b5"
+    },
+    {
+      "filename": "nax_BS.mod",
+      "sha256": "5d294cb36c1f06221ae80bfec8df677dfb98f5e41a6f57362c11b6616055b535"
+    },
+    {
+      "filename": "naz.mod",
+      "sha256": "a894c57ae2504a12aa45068855cda2ad31fc50ffed1b3baa8dcb8ed69f352848"
+    },
+    {
+      "filename": "Nca.mod",
+      "sha256": "8eff30883dbc81f14bc961108fe8d19da8249ef2af62b89679ccdc16125ca19c"
+    },
+    {
+      "filename": "ntIh.mod",
+      "sha256": "8be852a342fb56e6ee979dcbb84dfa766ba2c9f02d3cfa0197034e67b59412fc"
+    },
+    {
+      "filename": "ntleak.mod",
+      "sha256": "402265c7483d3da32e683981bd4f33199dca415fc32213850cb0aa3103772bad"
+    },
+    {
+      "filename": "ntt_int.mod",
+      "sha256": "bee50c23cdc7f32cf4005ab1c0311a1c93bd977c24ccbb671e37138c85e9afd3"
+    },
+    {
+      "filename": "ntt.mod",
+      "sha256": "c4aa11579e2d88c29d0904599962b435060a79ccccc067c959f1e6ac891a8f11"
+    },
+    {
+      "filename": "pasi.mod",
+      "sha256": "fa417a6b4ee71539878bb0014b2bc81294017325cbf22ba7854ea27bf6d1a391"
+    },
+    {
+      "filename": "savedist.mod",
+      "sha256": "86b4db322c3f59d9a25b42f5a8aa93006d1bb0a2b404559108fc03f3f5d6e3a5"
+    },
+    {
+      "filename": "tia.mod",
+      "sha256": "1b0e75be6d58a485cee4d54a2fa25d40b63efed835139d695553ecdc5ed51c23"
+    },
+    {
+      "filename": "vecstim.mod",
+      "sha256": "d915b8585d1f949f6dbb46e358f779d1ce0f56132c0b147df4abce01eac2623c"
+    },
+    {
+      "filename": "wrap.mod",
+      "sha256": "4aac134e8ab3f7d0b8c4bdeaf959bb8192ed4273c2ff2a9b7000a2277b8457f8"
+    }
+  ],
+  "scope": "Authenticated registration and object-link order. One full Peak1 exact reproduction verified with project-local GCC11.2, NEURON8.2.6 and48ranks; original locale/toolchain flags not authenticated."
+}

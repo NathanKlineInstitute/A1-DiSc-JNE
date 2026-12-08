@@ -1,0 +1,9 @@
+processed_trials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26]
+n_trials=25
+stim_onset_ms=3000.0
+response_window_ms=[0.0, 50.0]
+metric=rate_per_neuron
+group_order=['L2/3 PT', 'L4 SS', 'L4 PT', 'L5 IT', 'L5 PT', 'L6 CT', 'PV', 'SST', 'VIP', 'IN-Other']
+group_sizes={'L2/3 PT': 4799, 'L4 SS': 837, 'L4 PT': 837, 'L5 IT': 830, 'L5 PT': 471, 'L6 CT': 2848, 'PV': 573, 'SST': 317, 'VIP': 279, 'IN-Other': 396}
+excluded_thalamic_populations=['HTC', 'IRE', 'IREM', 'TC', 'TCM', 'TI', 'TIM']
+xmax=45.0

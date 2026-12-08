@@ -1,0 +1,95 @@
+--- legacy/model/sim.py
++++ model/sim.py
+@@ -82,9 +82,9 @@
+ #------------------------------------------------------------------------------
+ # Saving
+ #------------------------------------------------------------------------------
+-datasave_dir = '/home/aland/data'
++datasave_dir = os.environ['A1_RELEASE_OUTPUT_ROOT']
+ cfg.simLabel = dconf['sim']['name']
+-cfg.saveFolder = datasave_dir + cfg.simLabel  ## Set file output name
++cfg.saveFolder = os.path.join(datasave_dir, cfg.simLabel)  ## Set file output name
+ cfg.savePickle = True         							## Save pkl file
+ cfg.saveJson = False           							## Save json file
+ cfg.saveDataInclude = ['simData', 'simConfig', 'netParams', 'net'] 
+@@ -1456,11 +1456,11 @@
+ ####### UNCOMMENTED THE ABOVE FOR TEST TRIAL RUN ON NEUROSIM
+ # added on Feb 2nd - optimization params from Nikita Novikov
+ 
++from release_support import before_initialize, after_simulation
++before_initialize(cfg, netParams)
+ sim.initialize(simConfig=cfg, netParams=netParams)	# create network object and set cfg and net params
+ 
+-from utils import backupcfg, safemkdir
+-backupcfg(dconf['sim']['name'])
+-safemkdir('data') # make sure data (output) directory exists
++# The launcher preserves the exact input JSON in the unique output directory.
+ 
+ sim.net.createPops()               			# instantiate network populations
+ sim.net.createCells()              			# instantiate network cells based on defined populations
+@@ -1607,64 +1607,4 @@
+ 
+ sim.runSim()                      			# run parallel Neuron simulation
+ 
+-from read_write_data import save_to_pickle, save_pops_to_pickle, save_celldata_to_pickle
+-
+-datadir = datasave_dir + '/' + dconf['sim']['name']
+-# Create the directory if it doesn't exist
+-if not os.path.isdir(datadir):
+-    os.makedirs(datadir, exist_ok=True)
+-    print(f"Created directory: {datadir}")
+-
+-# distributed saving (to avoid errors with large output data)
+-if dconf['sim']['dosave']:
+-  sim.saveDataInNodes(saveFolder=datasave_dir)
+-  sim.gatherDataFromFiles(saveFolder=datasave_dir, saveMerged=False)
+-
+-
+-# Save cfg object in simConfig pickle file
+-cfg_file = datadir + '/simConfig.pkl'
+-save_to_pickle(cfg, cfg_file)
+-
+-# Save sim.allSimData object in simData pickle file
+-simData_file = datadir + '/simData.pkl'
+-save_to_pickle(sim.allSimData, simData_file)
+-
+-# Save the sim.net.pops object to a popsData pickle file
+-pops_file = datadir + '/popsData.pkl'
+-save_pops_to_pickle(sim.net.pops, pops_file)
+-
+-# calculate calcAbsSegCoords
+-for cell in sim.net.cells:
+-    cell.calcAbsSegCoords()
+-
+-# Save the sim.net.cells object to a cellsData pickle file
+-celldata_file = datadir + '/cellsData.pkl'
+-save_celldata_to_pickle(sim.net.allCells, celldata_file)
+-
+-
+-'''
+-if sim.rank == 0:
+-    layer_bounds= {'L1': 100, 'L2': 160, 'L3': 950, 'L4': 1250, 'L5A': 1334, 'L5B': 1550, 'L6': 2000}
+-    filename = sim.cfg.saveFolder+'/'+sim.cfg.simLabel
+-    sim.analysis.plotRaster(**{'include': sim.cfg.allpops, 'saveFig': filename+'_1sec', 'showFig': False, 'popRates': True, 'orderInverse': True, 'timeRange': [1500,2500], 'figSize': (14,12), 'lw': 0.3, 'markerSize': 3, 'marker': '.', 'dpi': 300})
+-    sim.analysis.plotRaster(**{'include': sim.cfg.allpops, 'saveFig': filename+'_5sec', 'showFig': False, 'popRates': True, 'orderInverse': True, 'timeRange': [1500,6500], 'figSize': (14,12), 'lw': 0.3, 'markerSize': 3, 'marker': '.', 'dpi': 300})
+-    sim.analysis.plotRaster(**{'include': sim.cfg.allpops, 'saveFig': filename+'_10sec', 'showFig': False, 'popRates': True, 'orderInverse': True, 'timeRange': [1500,11500], 'figSize': (14,12), 'lw': 0.3, 'markerSize': 3, 'marker': '.', 'dpi': 300})
+-    #sim.analysis.plotSpikeStats(stats=['rate'],figSize = (6,12), timeRange=[1500, 11500], dpi=300, showFig=0, saveFig=1)        
+-    for elec in [1, 6, 11, 16]:
+-        sim.analysis.plotLFP(**{'plots': ['timeSeries'], 'electrodes': [elec], 'timeRange': [1500, 6500], 'maxFreq':80, 'figSize': (8,4), 'saveData': False, 'saveFig': filename+'_LFP_signal_5s_elec_'+str(elec), 'showFig': False})
+-        sim.analysis.plotLFP(**{'plots': ['PSD'], 'electrodes': [elec], 'timeRange': [1500, 2500], 'maxFreq':80, 'figSize': (8,4), 'saveData': False, 'saveFig': filename+'_LFP_PSD_5s_elec_'+str(elec), 'showFig': False})
+-        sim.analysis.plotLFP(**{'plots': ['spectrogram'], 'electrodes': [elec], 'timeRange': [1500, 6500], 'maxFreq':80, 'figSize': (8,4), 'saveData': False, 'saveFig': filename+'_LFP_spec_5s_elec_'+str(elec), 'showFig': False})
+-        sim.analysis.plotLFP(**{'plots': ['timeSeries'], 'electrodes': [elec], 'timeRange': [1500, 11500], 'maxFreq':80, 'figSize': (16,4), 'saveData': False, 'saveFig': filename+'_LFP_signal_10s_elec_'+str(elec), 'showFig': False})
+-        sim.analysis.plotLFP(**{'plots': ['PSD'], 'electrodes': [elec], 'timeRange': [1500, 11500], 'maxFreq':80, 'figSize': (16,4), 'saveData': False, 'saveFig': filename+'_LFP_PSD_10s_elec_'+str(elec), 'showFig': False})
+-        sim.analysis.plotLFP(**{'plots': ['spectrogram'], 'electrodes': [elec], 'timeRange': [1500, 11500], 'maxFreq':80, 'figSize': (16,4), 'saveData': False, 'saveFig': filename+'_LFP_spec_10s_elec_'+str(elec), 'showFig': False})
+-    # tranges = [[2000, 2200],
+-    #             [2000, 2100]]
+-    #     #         [1980, 2100],
+-    #     #         [2080, 2200],
+-    #     #         [2030, 2150],
+-    #     #         [2100, 2200]] 
+-    # for t in tranges:
+-    #     sim.analysis.plotCSD(**{'spacing_um': 100, 'overlay': 'LFP', 'layer_lines': 1, 'layer_bounds': layer_bounds, 'timeRange': [t[0], t[1]], 'saveFig': filename[:-4]+'_CSD_%d-%d' % (t[0], t[1]), 'figSize': (6,9), 'dpi': 300, 'showFig': 0})
+-'''
+-
+-if (sim.rank == 0 and sim.pc.nhost()>1) or dconf['sim']['doquit']: quit()
++after_simulation(sim, cfg, dconf)

@@ -1,0 +1,632 @@
+{
+  "pass": true,
+  "category": "A_resolved_configuration_only",
+  "cells_created": false,
+  "simulation_advanced": false,
+  "trials": [
+    {
+      "trial": "peak_trial_1",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_2",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_3",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_4",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_5",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_6",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_7",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_8",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_9",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_10",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_11",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_12",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_13",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_14",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_15",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_16",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_17",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_18",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_19",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_20",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_21",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_23",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_24",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_25",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "peak_trial_26",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_1",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_2",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_3",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_5",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_7",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_8",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_9",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_10",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_11",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_12",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_13",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_14",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_15",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_16",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_17",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_18",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_19",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_20",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_22",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_23",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_24",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_25",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_26",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_4",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "mid_trial_6",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_1",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_2",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_3",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_4",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_5",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_6",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_7",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_8",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_9",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_10",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_11",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_13",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_14",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_15",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_17",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_18",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_19",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_20",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_23",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_24",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_25",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_26",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_27",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_12",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "low_trial_16",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_1",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_2",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_3",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_4",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_5",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_6",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_7",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_8",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_9",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_10",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_11",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_12",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_13",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_14",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_15",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_16",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_17",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_18",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_19",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_20",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_21",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_22",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_23",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_24",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "off_best_trial_25",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 148
+    },
+    {
+      "trial": "baseline_trial_1",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 145
+    },
+    {
+      "trial": "baseline_trial_2",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 145
+    },
+    {
+      "trial": "baseline_trial_3",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 145
+    },
+    {
+      "trial": "baseline_trial_4",
+      "pass": true,
+      "differences": {},
+      "scientific_keys_compared": 145
+    }
+  ]
+}

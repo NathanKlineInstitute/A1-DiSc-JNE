@@ -1,0 +1,81 @@
+{
+  "source_alias": "historical_Figure2_data/peak_trial_1/simData.pkl",
+  "source_identity_kind": "path_size_mtime_ns_not_content_SHA256",
+  "bytes": 12319650413,
+  "mtime_ns": 1774986532139052756,
+  "LFP_shape": [
+    2000,
+    20
+  ],
+  "t_shape": [
+    2000
+  ],
+  "t_first_last": [
+    2900.099999998458,
+    3099.999999998276
+  ],
+  "spikes": 16477,
+  "iMembrane_cells": 12908,
+  "iMembrane_shapes": {
+    "0": [
+      2000,
+      2
+    ],
+    "48": [
+      2000,
+      2
+    ],
+    "96": [
+      2000,
+      2
+    ]
+  },
+  "historical_dnumc": {
+    "NGF1": 150,
+    "IT2": 337,
+    "SOM2": 4,
+    "PV2": 12,
+    "VIP2": 15,
+    "NGF2": 10,
+    "IT3": 4460,
+    "SOM3": 69,
+    "PV3": 175,
+    "VIP3": 210,
+    "NGF3": 149,
+    "ITP4": 836,
+    "ITS4": 836,
+    "SOM4": 23,
+    "PV4": 92,
+    "VIP4": 12,
+    "NGF4": 13,
+    "IT5A": 358,
+    "CT5A": 358,
+    "SOM5A": 42,
+    "PV5A": 72,
+    "VIP5A": 9,
+    "NGF5A": 7,
+    "IT5B": 470,
+    "PT5B": 470,
+    "CT5B": 470,
+    "SOM5B": 111,
+    "PV5B": 133,
+    "VIP5B": 16,
+    "NGF5B": 23,
+    "IT6": 1008,
+    "CT6": 1008,
+    "SOM6": 62,
+    "PV6": 83,
+    "VIP6": 11,
+    "NGF6": 37,
+    "TC": 115,
+    "TCM": 154,
+    "HTC": 37,
+    "IRE": 154,
+    "IREM": 154,
+    "TI": 50,
+    "TIM": 50
+  },
+  "note": "Historical dnumc uses max_gid-min_gid and is one less than population size; do not interpret as an exact count.",
+  "seconds": 9.196280479431152,
+  "npz_sha256": "ba68f3151438033d7ef61c7b46cc32b7644ba2b1f5e29e565a61168de16ea32d"
+}

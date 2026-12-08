@@ -1,0 +1,3434 @@
+{
+  "pass": true,
+  "category": "A_static_only",
+  "checks": [
+    {
+      "name": "authenticated_mechanism_registration_order",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/CT5A_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/CT5B_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/CT6_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/HTC_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/IT2_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/IT3_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/IT5A_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/IT5B_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/IT6_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/ITP4_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/ITS4_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/NGF_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/PT5B_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/PV_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/RE_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/SOM_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/TC_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/TI_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/VIP_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/bkgWeightPops.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:cells/cellDensity.pkl",
+      "pass": true
+    },
+    {
+      "name": "historical_source:conf.py",
+      "pass": true
+    },
+    {
+      "name": "historical_source:conn/conn.pkl",
+      "pass": true
+    },
+    {
+      "name": "historical_source:data/v34_batch25/trial_2142/trial_2142_cfg.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mech_changes_1.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/APCounter2.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/CA1ika.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/CA1ikdr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/CA1ina.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/Cadynamics.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/DynamicNetStim.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/HH2.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/HH_traub.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IC.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ICal.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IKM.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IKsin.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IL.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IL_gutnick.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IM_cortex.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IT.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/IT2.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/Iahp.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/Ican.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/MyExp2SynAlpha.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/MyExp2SynBB.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/MyExp2SynNMDABB.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/Nca.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ar_traub.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/beforestep_py.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cad.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cadad.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cadecay_destexhe.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cadyn.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cagk.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cal_mh.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cal_mig.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/can_mig.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cancr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/canin.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/caolmw.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/capr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cat_mig.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cat_traub.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/catcb.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_CavL.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_CavN.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_KCaS.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_Kdrfastngf.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_KvAngf.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_KvCaB.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_Navngf.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ch_leak.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cp.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/cp2.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/gabab.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/h_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/h_harnett.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/h_kole.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/h_migliore.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/hin.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/htc.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ican_sidi.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/icaolmw.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/icapr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/iccr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/iconc_Ca.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/iholmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/iholmw.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ihpyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ikscr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ipulse3.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kBK.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kahppr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kaolmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kap_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kapcb.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kapin.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kapyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kca.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kcaolmw.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kcpr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kctin.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdmc_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdr2_orig.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdr_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdrbwb.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdrcr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdrin.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdrolmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdrpr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kdrpyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kl.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/km.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/kv.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/my_exp2syn.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/na_2.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/naf2.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nafbwb.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nafcr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nafolmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nafpr.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nafpyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nafx.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nap_sidi.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/nax_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/naz.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ntIh.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ntleak.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ntt.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ntt_int.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/pasi.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/savedist.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/tia.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/vecstim.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/wrap.mod",
+      "pass": true
+    },
+    {
+      "name": "historical_source:read_write_data.py",
+      "pass": true
+    },
+    {
+      "name": "historical_source:sim.py",
+      "pass": true
+    },
+    {
+      "name": "historical_source:utils.py",
+      "pass": true
+    },
+    {
+      "name": "historical_source:ibkg_mech1_vrest_-70.json",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/ghk.inc",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/aux_fun.inc",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/bg_cvode.inc",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/misc.h",
+      "pass": true
+    },
+    {
+      "name": "historical_source:mod/parameters.multi",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/CT5A_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/CT5B_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/CT6_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/HTC_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/IT2_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/IT3_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/IT5A_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/IT5B_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/IT6_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/ITP4_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/ITS4_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/NGF_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/PT5B_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/PV_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/RE_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/SOM_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/TC_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/TI_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/VIP_reduced_cellParams.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/bkgWeightPops.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:cells/cellDensity.pkl",
+      "pass": true
+    },
+    {
+      "name": "release_source:conf.py",
+      "pass": true
+    },
+    {
+      "name": "release_source:conn/conn.pkl",
+      "pass": true
+    },
+    {
+      "name": "release_source:data/v34_batch25/trial_2142/trial_2142_cfg.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:ibkg_mech1_vrest_-70.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:mech_changes_1.json",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/APCounter2.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/CA1ika.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/CA1ikdr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/CA1ina.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/Cadynamics.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/DynamicNetStim.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/HH2.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/HH_traub.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IC.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ICal.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IKM.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IKsin.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IL.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IL_gutnick.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IM_cortex.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IT.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/IT2.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/Iahp.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/Ican.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/MyExp2SynAlpha.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/MyExp2SynBB.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/MyExp2SynNMDABB.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/Nca.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ar_traub.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/aux_fun.inc",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/beforestep_py.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/bg_cvode.inc",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cad.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cadad.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cadecay_destexhe.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cadyn.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cagk.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cal_mh.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cal_mig.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/can_mig.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cancr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/canin.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/caolmw.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/capr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cat_mig.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cat_traub.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/catcb.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_CavL.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_CavN.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_KCaS.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_Kdrfastngf.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_KvAngf.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_KvCaB.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_Navngf.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ch_leak.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cp.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/cp2.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/gabab.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ghk.inc",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/h_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/h_harnett.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/h_kole.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/h_migliore.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/hin.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/htc.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ican_sidi.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/icaolmw.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/icapr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/iccr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/iconc_Ca.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/iholmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/iholmw.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ihpyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ikscr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ipulse3.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kBK.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kahppr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kaolmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kap_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kapcb.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kapin.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kapyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kca.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kcaolmw.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kcpr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kctin.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdmc_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdr2_orig.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdr_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdrbwb.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdrcr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdrin.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdrolmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdrpr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kdrpyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kl.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/km.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/kv.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/misc.h",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/my_exp2syn.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/na_2.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/naf2.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nafbwb.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nafcr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nafolmkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nafpr.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nafpyrkop.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nafx.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nap_sidi.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/nax_BS.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/naz.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ntIh.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ntleak.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ntt.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/ntt_int.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/parameters.multi",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/pasi.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/savedist.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/tia.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/vecstim.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:mod/wrap.mod",
+      "pass": true
+    },
+    {
+      "name": "release_source:read_write_data.py",
+      "pass": true
+    },
+    {
+      "name": "release_source:sim.py",
+      "pass": true
+    },
+    {
+      "name": "release_source:utils.py",
+      "pass": true
+    },
+    {
+      "name": "exact_portability_diff",
+      "pass": true
+    },
+    {
+      "name": "104_frozen_configurations",
+      "pass": true
+    },
+    {
+      "name": "100_stimulated_4_baseline",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_1",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_1",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_1",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_1",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_2",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_2",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_2",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_2",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_3",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_3",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_3",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_3",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_4",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_4",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_4",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_4",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_5",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_5",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_5",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_5",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_6",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_6",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_6",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_6",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_7",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_7",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_7",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_7",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_8",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_8",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_8",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_8",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_9",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_9",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_9",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_9",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_10",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_10",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_10",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_10",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_11",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_11",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_11",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_11",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_12",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_12",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_12",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_12",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_13",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_13",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_13",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_13",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_14",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_14",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_14",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_14",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_15",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_15",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_15",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_15",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_16",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_16",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_16",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_16",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_17",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_17",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_17",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_17",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_18",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_18",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_18",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_18",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_19",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_19",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_19",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_19",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_20",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_20",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_20",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_20",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_21",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_21",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_21",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_21",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_23",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_23",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_23",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_23",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_24",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_24",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_24",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_24",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_25",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_25",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_25",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_25",
+      "pass": true
+    },
+    {
+      "name": "config_hash:peak_trial_26",
+      "pass": true
+    },
+    {
+      "name": "seeds:peak_trial_26",
+      "pass": true
+    },
+    {
+      "name": "time_scale:peak_trial_26",
+      "pass": true
+    },
+    {
+      "name": "stimulus:peak_trial_26",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_1",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_1",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_1",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_1",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_2",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_2",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_2",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_2",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_3",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_3",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_3",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_3",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_5",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_5",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_5",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_5",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_7",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_7",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_7",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_7",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_8",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_8",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_8",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_8",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_9",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_9",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_9",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_9",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_10",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_10",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_10",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_10",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_11",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_11",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_11",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_11",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_12",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_12",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_12",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_12",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_13",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_13",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_13",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_13",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_14",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_14",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_14",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_14",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_15",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_15",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_15",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_15",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_16",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_16",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_16",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_16",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_17",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_17",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_17",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_17",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_18",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_18",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_18",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_18",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_19",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_19",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_19",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_19",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_20",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_20",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_20",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_20",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_22",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_22",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_22",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_22",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_23",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_23",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_23",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_23",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_24",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_24",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_24",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_24",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_25",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_25",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_25",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_25",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_26",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_26",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_26",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_26",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_4",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_4",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_4",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_4",
+      "pass": true
+    },
+    {
+      "name": "config_hash:mid_trial_6",
+      "pass": true
+    },
+    {
+      "name": "seeds:mid_trial_6",
+      "pass": true
+    },
+    {
+      "name": "time_scale:mid_trial_6",
+      "pass": true
+    },
+    {
+      "name": "stimulus:mid_trial_6",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_1",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_1",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_1",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_1",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_2",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_2",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_2",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_2",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_3",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_3",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_3",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_3",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_4",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_4",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_4",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_4",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_5",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_5",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_5",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_5",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_6",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_6",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_6",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_6",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_7",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_7",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_7",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_7",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_8",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_8",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_8",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_8",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_9",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_9",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_9",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_9",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_10",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_10",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_10",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_10",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_11",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_11",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_11",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_11",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_13",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_13",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_13",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_13",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_14",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_14",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_14",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_14",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_15",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_15",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_15",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_15",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_17",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_17",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_17",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_17",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_18",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_18",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_18",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_18",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_19",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_19",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_19",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_19",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_20",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_20",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_20",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_20",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_23",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_23",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_23",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_23",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_24",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_24",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_24",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_24",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_25",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_25",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_25",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_25",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_26",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_26",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_26",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_26",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_27",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_27",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_27",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_27",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_12",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_12",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_12",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_12",
+      "pass": true
+    },
+    {
+      "name": "config_hash:low_trial_16",
+      "pass": true
+    },
+    {
+      "name": "seeds:low_trial_16",
+      "pass": true
+    },
+    {
+      "name": "time_scale:low_trial_16",
+      "pass": true
+    },
+    {
+      "name": "stimulus:low_trial_16",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_1",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_1",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_1",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_1",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_2",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_2",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_2",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_2",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_3",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_3",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_3",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_3",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_4",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_4",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_4",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_4",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_5",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_5",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_5",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_5",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_6",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_6",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_6",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_6",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_7",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_7",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_7",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_7",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_8",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_8",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_8",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_8",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_9",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_9",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_9",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_9",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_10",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_10",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_10",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_10",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_11",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_11",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_11",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_11",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_12",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_12",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_12",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_12",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_13",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_13",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_13",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_13",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_14",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_14",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_14",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_14",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_15",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_15",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_15",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_15",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_16",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_16",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_16",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_16",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_17",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_17",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_17",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_17",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_18",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_18",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_18",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_18",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_19",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_19",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_19",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_19",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_20",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_20",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_20",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_20",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_21",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_21",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_21",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_21",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_22",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_22",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_22",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_22",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_23",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_23",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_23",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_23",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_24",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_24",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_24",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_24",
+      "pass": true
+    },
+    {
+      "name": "config_hash:off_best_trial_25",
+      "pass": true
+    },
+    {
+      "name": "seeds:off_best_trial_25",
+      "pass": true
+    },
+    {
+      "name": "time_scale:off_best_trial_25",
+      "pass": true
+    },
+    {
+      "name": "stimulus:off_best_trial_25",
+      "pass": true
+    },
+    {
+      "name": "config_hash:baseline_trial_1",
+      "pass": true
+    },
+    {
+      "name": "seeds:baseline_trial_1",
+      "pass": true
+    },
+    {
+      "name": "time_scale:baseline_trial_1",
+      "pass": true
+    },
+    {
+      "name": "config_hash:baseline_trial_2",
+      "pass": true
+    },
+    {
+      "name": "seeds:baseline_trial_2",
+      "pass": true
+    },
+    {
+      "name": "time_scale:baseline_trial_2",
+      "pass": true
+    },
+    {
+      "name": "config_hash:baseline_trial_3",
+      "pass": true
+    },
+    {
+      "name": "seeds:baseline_trial_3",
+      "pass": true
+    },
+    {
+      "name": "time_scale:baseline_trial_3",
+      "pass": true
+    },
+    {
+      "name": "config_hash:baseline_trial_4",
+      "pass": true
+    },
+    {
+      "name": "seeds:baseline_trial_4",
+      "pass": true
+    },
+    {
+      "name": "time_scale:baseline_trial_4",
+      "pass": true
+    },
+    {
+      "name": "no_duplicate_retained_identities",
+      "pass": true
+    },
+    {
+      "name": "peak_retained_seeds",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/DESIGN_INTERPRETATION.md",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/PROVENANCE.md",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/README.md",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/common.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/compare_outputs.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/compat/mne.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/config.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/fig2.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/fig2_final.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/fig2_panel_a_final.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/fig2_polished_runner.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/fig3.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/check_figure2_data.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2_bc.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2_bc_fixed_depths_0_25ms.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2_de.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2_outputs_revised/figure2_panels_D_E_values.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2_panelB_CSD_only.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2_panelC_CSD_only.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2_panel_A.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure2bcversion2.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/B_LFP/figure3_panel_B_settings_0_25ms.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/B_LFP/figure3_panel_B_summary_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/B_LFP/figure3_panel_B_trial_percentages_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/B_LFP/figure3_panel_B_trial_raw_after_baseline_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/C_CSD/figure3_panel_C_settings_0_25ms.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/C_CSD/figure3_panel_C_summary_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/C_CSD/figure3_panel_C_trial_percentages_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/C_CSD/figure3_panel_C_trial_raw_after_baseline_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/D_MUA/figure3_panel_D_settings_0_25ms.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/D_MUA/figure3_panel_D_summary_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/D_MUA/figure3_panel_D_trial_percentages_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/D_MUA/figure3_panel_D_trial_raw_mua_envelope_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/FINAL_PAPER/E_HEATMAP/figure3_panel_E_values_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3B_final/figure3_panel_B_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3B_final/figure3_panel_B_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3B_final_polished/figure3_panel_B_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3B_final_polished/figure3_panel_B_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3C_final/figure3_panel_C_settings.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3C_final/figure3_panel_C_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3C_final/figure3_panel_C_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3C_final/figure3d.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3C_final/validate_figure3c.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_final/figure3_panel_D_settings.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_final/figure3_panel_D_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_final/figure3_panel_D_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_final/figure3_panel_D_trial_raw_values.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_mua_envelope/figure3_panel_D_settings.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_mua_envelope/figure3_panel_D_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_mua_envelope/figure3_panel_D_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3D_mua_envelope/figure3_panel_D_trial_raw_mua_envelope.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3E_final/figure3_panel_E_values.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3_population_analysis/figure3_panel_B_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3_population_analysis/figure3_panel_B_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3_population_analysis_abs/figure3_panel_B_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3_population_analysis_abs/figure3_panel_B_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3_population_analysis_peak/figure3_panel_B_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3_population_analysis_peak/figure3_panel_B_trial_percentages.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3c.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figure3f.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/figuree.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_1/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_10/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_11/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_12/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_13/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_14/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_15/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_16/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_17/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_18/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_19/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_2/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_20/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_21/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_23/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_24/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_25/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_26/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_3/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_4/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_5/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_6/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_7/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_8/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/offline_lfp/peak_trial_9/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/figure3_outputs/peak_trial_1_offline_lfp/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/generate_lfp_csd_mua.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_1/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_10/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_11/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_12/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_13/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_14/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_15/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_16/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_17/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_18/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_19/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_2/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_20/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_21/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_23/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_24/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_25/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_26/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_3/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_4/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_5/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_6/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_7/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_8/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/reconstructed_population_lfp/peak_trial_9/reconstruction_validation.txt",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2_FINAL/figure2_response_metrics_summary_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2_FINAL/figure2_response_metrics_trial_level_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2_FINAL_CSD_baseline_corrected/figure2_response_metrics_summary_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2_FINAL_CSD_baseline_corrected/figure2_response_metrics_trial_level_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2_FINAL_MUA_CONSISTENT/figure2_response_metrics_summary_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2_FINAL_MUA_CONSISTENT/figure2_response_metrics_trial_level_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2_all25/figure2_panels_D_E_values.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2bcversion2/figure2_response_metrics_summary_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/figure2bcversion2/figure2_response_metrics_trial_level_0_25ms.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/mua/figure3_outputs/figure3_BCD_all_trial_values.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/mua/figure3_outputs/figure3_BCD_condition_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/mua/figure3_outputs/figure3_BCD_pooled_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/mua/figure3b.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_figures/mua/reconstruct_population_lfp.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_plotting.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy/gozde/DISC/sim_utils.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/legacy_file_inventory.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/manifests/fig2_inputs.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/manifests/fig3_inputs.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/tests/expected/fig2_summary_expected.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/tests/expected/fig3B_summary_expected.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/tests/expected/fig3C_summary_expected.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/tests/expected/fig3D_summary_expected.csv",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/tests/test_disc_jne.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/validate_inputs.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/verify_fig2_overlay.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/verify_legacy_sources.py",
+      "pass": true
+    },
+    {
+      "name": "offline_source:analysis/disc_jne/RELATED_FIGURES.md",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/batch/batch.py",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/cell/compartCell.py",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/cell/pointCell.py",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/conversion/excel.py",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/network/conn.py",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/sim/run.py",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/sim/setup.py",
+      "pass": true
+    },
+    {
+      "name": "historical_dependency:netpyne/specs/simConfig.py",
+      "pass": true
+    }
+  ]
+}

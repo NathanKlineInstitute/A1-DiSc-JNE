@@ -1,0 +1,121 @@
+{
+  "CSD": {
+    "baseline": "per-depth",
+    "depth_order": "electrode coordinates",
+    "metric": "RMS over response time and CSD depths",
+    "source": "grouped population-specific reconstructed LFP"
+  },
+  "LFP": {
+    "aggregation": "group native populations by summation",
+    "baseline": "contact-wise",
+    "metric": "RMS over response time and contacts",
+    "source": "population-specific reconstructed LFP"
+  },
+  "MUA_like": {
+    "baseline": "contact-wise",
+    "clip_negative_to_zero": true,
+    "filter": "fourth-order zero-phase Butterworth",
+    "gaussian_sigma_ms": 1.0,
+    "highpass_hz": 300.0,
+    "metric": "mean envelope over response time and contacts",
+    "nonlinear_order": "sum native population LFPs within group before filtering and rectification",
+    "rectification": "absolute value",
+    "source": "grouped population-specific reconstructed LFP"
+  },
+  "across_realization_summary": "mean and sample SEM across 25 stimseeds",
+  "baseline_window_ms_half_open": [
+    -50.0,
+    0.0
+  ],
+  "deep_layer_group_note": "Deep-layer IT/CT = IT6 + CT5A + CT5B + CT6",
+  "figure": 3,
+  "final_panel_mapping": {
+    "A": "LFP",
+    "B": "CSD",
+    "C": "MUA",
+    "D": "summary heatmap"
+  },
+  "input_identity": "same 25 retained Peak stimseed outputs as Figure 2; connseed=1; stimseeds 1-21,23-26",
+  "legacy_source_sha256": {
+    "figure3_outputs/figure3C_final/figure3d.py": "a36d6660a5a656f98b8c8212eab0f514838c59c09ce9f261990341db99400f57",
+    "figure3_outputs/figure3c.py": "89e48362c9fc5a0d412dd69ba99dd7a0f53ce98cf3a64113515d74933ad22377",
+    "sim_figures/mua/figure3b.py": "eaddc79a5742aaaf3a502f1f9265daae9d43ce74c6158ef485d8f3bcace299bc"
+  },
+  "manifest_sha256": "c5c32dc76fd21700c95df25e3d881209f09979ac31b7100dfd5aa6a84755308b",
+  "normalization": "within realization separately for each signal; group percentages sum to 100",
+  "population_groups": {
+    "Deep-layer IT/CT": [
+      "IT6",
+      "CT5A",
+      "CT5B",
+      "CT6"
+    ],
+    "L2/3 IT": [
+      "IT2",
+      "IT3"
+    ],
+    "L4 IT": [
+      "ITP4"
+    ],
+    "L4 SS": [
+      "ITS4"
+    ],
+    "L5 IT": [
+      "IT5A",
+      "IT5B"
+    ],
+    "L5 PT": [
+      "PT5B"
+    ],
+    "NGF": [
+      "NGF1",
+      "NGF2",
+      "NGF3",
+      "NGF4",
+      "NGF5A",
+      "NGF5B",
+      "NGF6"
+    ],
+    "PV": [
+      "PV2",
+      "PV3",
+      "PV4",
+      "PV5A",
+      "PV5B",
+      "PV6"
+    ],
+    "SST": [
+      "SOM2",
+      "SOM3",
+      "SOM4",
+      "SOM5A",
+      "SOM5B",
+      "SOM6"
+    ],
+    "VIP": [
+      "VIP2",
+      "VIP3",
+      "VIP4",
+      "VIP5A",
+      "VIP5B",
+      "VIP6"
+    ]
+  },
+  "response_window_ms_half_open": [
+    0.0,
+    25.0
+  ],
+  "software": {
+    "matplotlib": "3.5.3",
+    "numpy": "1.21.6",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-debian-trixie-sid",
+    "python": "3.7.6",
+    "scipy": "1.7.3"
+  },
+  "source_panel_mapping": {
+    "B": "LFP",
+    "C": "CSD",
+    "D": "MUA-like",
+    "E": "summary heatmap"
+  }
+}

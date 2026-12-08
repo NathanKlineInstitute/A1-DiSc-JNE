@@ -1,0 +1,531 @@
+{
+  "success": true,
+  "actions": {
+    "FETCH": [
+      {
+        "name": "libstdcxx-ng",
+        "version": "11.2.0",
+        "build": "h1234567_1",
+        "build_number": 1,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "libstdcxx-ng-11.2.0-h1234567_1.conda",
+        "md5": "57623d10a70e09e1d048c2b2b6f4e2dd",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-ng-11.2.0-h1234567_1.conda",
+        "sha256": "4da22842de544990e623ed38dfd9b468cc26cc592a102e41bcf45c91bcce9aa2",
+        "depends": [
+          "__glibc >=2.17"
+        ],
+        "constrains": [],
+        "license": "GPL-3.0-only WITH GCC-exception-3.1",
+        "timestamp": 1654090800000,
+        "size": 4919942
+      },
+      {
+        "name": "_libgcc_mutex",
+        "version": "0.1",
+        "build": "main",
+        "build_number": 0,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "_libgcc_mutex-0.1-main.conda",
+        "md5": "c3473ff8bdb3d124ed5ff11ec380d6f9",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/_libgcc_mutex-0.1-main.conda",
+        "sha256": "476626712f60e5ef0fe04c354727152b1ee5285d57ccd3575c7be930122bd051",
+        "depends": [],
+        "constrains": [],
+        "license": "",
+        "timestamp": 1562011674000,
+        "size": 3473
+      },
+      {
+        "name": "libgomp",
+        "version": "11.2.0",
+        "build": "h1234567_1",
+        "build_number": 1,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "libgomp-11.2.0-h1234567_1.conda",
+        "md5": "b372c0eea9b60732fdae4b817a63c8cd",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgomp-11.2.0-h1234567_1.conda",
+        "sha256": "a1c6e599df45e116af81c36ec4c9efb1793fa3a0b854dd90dd6c8813cd476e90",
+        "depends": [
+          "_libgcc_mutex 0.1 main"
+        ],
+        "constrains": [],
+        "license": "GPL-3.0-only WITH GCC-exception-3.1",
+        "timestamp": 1654090775000,
+        "size": 485145
+      },
+      {
+        "name": "sysroot_linux-64",
+        "version": "2.17",
+        "build": "h57e8cba_10",
+        "build_number": 10,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "noarch",
+        "fn": "sysroot_linux-64-2.17-h57e8cba_10.tar.bz2",
+        "md5": "daa11b19c141284d62536ba03f4c73aa",
+        "url": "https://repo.anaconda.com/pkgs/main/noarch/sysroot_linux-64-2.17-h57e8cba_10.tar.bz2",
+        "sha256": "58be41f285f25ecc3cb6fd6d5cb7965162c562d5b6d76ffdd4a7a774efc1347b",
+        "depends": [
+          "_sysroot_linux-64_curr_repodata_hack 3.*",
+          "kernel-headers_linux-64 3.10.0 h57e8cba_10"
+        ],
+        "constrains": [],
+        "track_features": "sysroot_linux-64_2.17",
+        "noarch": "generic",
+        "license": "LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later AND MPL-2.0",
+        "package_type": "noarch_generic",
+        "timestamp": 1611125308000,
+        "size": 34168696
+      },
+      {
+        "name": "gxx_linux-64",
+        "version": "11.2.0",
+        "build": "h06a4308_3",
+        "build_number": 3,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "gxx_linux-64-11.2.0-h06a4308_3.conda",
+        "md5": "ea3f72dd2f90db32db5567c6973c6feb",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/gxx_linux-64-11.2.0-h06a4308_3.conda",
+        "sha256": "4b72b1234888ec6f5cbcb38bc10fed76464778722c881949a29464e469adbaa6",
+        "depends": [
+          "binutils_linux-64 2.40.0 h06a4308_3",
+          "gcc_linux-64 11.2.0 h931ca3c_3",
+          "gxx_impl_linux-64 11.2.0.*",
+          "sysroot_linux-64"
+        ],
+        "constrains": [],
+        "license": "BSD-3-Clause",
+        "timestamp": 1773842529000,
+        "size": 25936
+      },
+      {
+        "name": "binutils_linux-64",
+        "version": "2.40.0",
+        "build": "h06a4308_3",
+        "build_number": 3,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "binutils_linux-64-2.40.0-h06a4308_3.conda",
+        "md5": "194edb9eb715eb5c92eb77d5a6abde05",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/binutils_linux-64-2.40.0-h06a4308_3.conda",
+        "sha256": "899fd74a02e8b7478a8824b6dbeb6f23e30b1c236b3b3a1cebe7ad18594e797c",
+        "depends": [
+          "binutils_impl_linux-64 2.40.0.*",
+          "sysroot_linux-64"
+        ],
+        "constrains": [],
+        "license": "BSD-3-Clause",
+        "timestamp": 1773842521000,
+        "size": 25479
+      },
+      {
+        "name": "libstdcxx-devel_linux-64",
+        "version": "11.2.0",
+        "build": "h1234567_1",
+        "build_number": 1,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "libstdcxx-devel_linux-64-11.2.0-h1234567_1.conda",
+        "md5": "1b838d355c9c962e0e822d0eda7564fa",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-devel_linux-64-11.2.0-h1234567_1.conda",
+        "sha256": "84150fcf17d33d1f091379da7cb0d285baa5e996ca929066177b503eb31c9491",
+        "depends": [],
+        "constrains": [],
+        "license": "GPL-3.0-only WITH GCC-exception-3.1",
+        "timestamp": 1654090781000,
+        "size": 15306004
+      },
+      {
+        "name": "libgcc-ng",
+        "version": "11.2.0",
+        "build": "h1234567_1",
+        "build_number": 1,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "libgcc-ng-11.2.0-h1234567_1.conda",
+        "md5": "a87728dabf3151fb9cfa990bd2eb0464",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgcc-ng-11.2.0-h1234567_1.conda",
+        "sha256": "cdcce11f1c6ca57ba686ab92f3a5c122efe1e0630e00c6ad275624ce79008aa7",
+        "depends": [
+          "_libgcc_mutex 0.1 main",
+          "_openmp_mutex",
+          "_libgcc_mutex * main",
+          "__glibc >=2.17"
+        ],
+        "constrains": [
+          "_libgcc_mutex 0.1 main",
+          "_openmp_mutex",
+          "libgomp 11.2.0 h1234567_1"
+        ],
+        "license": "GPL-3.0-only WITH GCC-exception-3.1",
+        "timestamp": 1654090827000,
+        "size": 5602184
+      },
+      {
+        "name": "binutils_impl_linux-64",
+        "version": "2.40",
+        "build": "h5293946_0",
+        "build_number": 0,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "binutils_impl_linux-64-2.40-h5293946_0.conda",
+        "md5": "4e917a1cfafd2ac6c5b47fb17f6e2ab6",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/binutils_impl_linux-64-2.40-h5293946_0.conda",
+        "sha256": "396765e1832d56dc2aee1e373b6127dad9857dc06ab6cf08d6e4ac645c16a095",
+        "depends": [
+          "ld_impl_linux-64 2.40 h12ee557_0",
+          "libstdcxx-ng >=4.9",
+          "sysroot_linux-64"
+        ],
+        "constrains": [],
+        "license": "GPL-3.0-only",
+        "timestamp": 1727336199000,
+        "size": 9092845
+      },
+      {
+        "name": "_sysroot_linux-64_curr_repodata_hack",
+        "version": "3",
+        "build": "haa98f57_10",
+        "build_number": 10,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "noarch",
+        "fn": "_sysroot_linux-64_curr_repodata_hack-3-haa98f57_10.tar.bz2",
+        "md5": "3d11810264df927797876ba64fd2a714",
+        "url": "https://repo.anaconda.com/pkgs/main/noarch/_sysroot_linux-64_curr_repodata_hack-3-haa98f57_10.tar.bz2",
+        "sha256": "4cddefa5f393ddcb8a28426df841573016d5c2211219441d5870482eb98202aa",
+        "depends": [],
+        "constrains": [],
+        "noarch": "generic",
+        "license": "LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later AND MPL-2.0",
+        "package_type": "noarch_generic",
+        "timestamp": 1611125301000,
+        "size": 12544
+      },
+      {
+        "name": "gcc_impl_linux-64",
+        "version": "11.2.0",
+        "build": "h1234567_1",
+        "build_number": 1,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "gcc_impl_linux-64-11.2.0-h1234567_1.conda",
+        "md5": "d3fa9d40b5dcc3f227b78bf2fdc2bf2c",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/gcc_impl_linux-64-11.2.0-h1234567_1.conda",
+        "sha256": "84035d4168f91d282b4a5c724b53e20cb2a07f5ad0da325633f3047ef064366f",
+        "depends": [
+          "binutils_impl_linux-64 >=2.38",
+          "libgcc-devel_linux-64 11.2.0 h1234567_1",
+          "libgcc-ng >=11.2.0",
+          "libgcc-ng >=4.9",
+          "libgomp >=11.2.0",
+          "libstdcxx-ng >=11.2.0",
+          "libstdcxx-ng >=4.9",
+          "sysroot_linux-64"
+        ],
+        "constrains": [],
+        "license": "GPL-3.0-only WITH GCC-exception-3.1",
+        "timestamp": 1654090883000,
+        "size": 23277954
+      },
+      {
+        "name": "kernel-headers_linux-64",
+        "version": "3.10.0",
+        "build": "h57e8cba_10",
+        "build_number": 10,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "noarch",
+        "fn": "kernel-headers_linux-64-3.10.0-h57e8cba_10.tar.bz2",
+        "md5": "e3bd6db33d8c10ba1f0ec109df503827",
+        "url": "https://repo.anaconda.com/pkgs/main/noarch/kernel-headers_linux-64-3.10.0-h57e8cba_10.tar.bz2",
+        "sha256": "d499f6ee2be1a50514a7e415d15ad6f4d83db34db7faa0dcbf9a5f35cef494c2",
+        "depends": [
+          "_sysroot_linux-64_curr_repodata_hack 3.*"
+        ],
+        "constrains": [
+          "sysroot_linux-64 2.17"
+        ],
+        "noarch": "generic",
+        "license": "LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later AND MPL-2.0",
+        "package_type": "noarch_generic",
+        "timestamp": 1611125303000,
+        "size": 974985
+      },
+      {
+        "name": "libgcc-devel_linux-64",
+        "version": "11.2.0",
+        "build": "h1234567_1",
+        "build_number": 1,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "libgcc-devel_linux-64-11.2.0-h1234567_1.conda",
+        "md5": "f667c768c8bfce044f2623c84321e2c5",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgcc-devel_linux-64-11.2.0-h1234567_1.conda",
+        "sha256": "f2dfbd8ab721f9c414a1d5ec614c3f9170e6e13f93a8d1cbdbe677615f10db39",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0"
+        ],
+        "constrains": [],
+        "license": "GPL-3.0-only WITH GCC-exception-3.1",
+        "timestamp": 1654090753000,
+        "size": 2621635
+      },
+      {
+        "name": "_openmp_mutex",
+        "version": "5.1",
+        "build": "52_gnu",
+        "build_number": 52,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "_openmp_mutex-5.1-52_gnu.conda",
+        "md5": "8c74a3d91bfc4b484c91ed7201f84fba",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/_openmp_mutex-5.1-52_gnu.conda",
+        "sha256": "2f2c16a33f51ba032e8d4929b4d2e9173d81931d8d280a4a4a85a2412e8bdaf0",
+        "depends": [],
+        "constrains": [],
+        "license": "BSD-3-Clause",
+        "timestamp": 1779131107000,
+        "size": 6672
+      },
+      {
+        "name": "gcc_linux-64",
+        "version": "11.2.0",
+        "build": "h931ca3c_3",
+        "build_number": 3,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "gcc_linux-64-11.2.0-h931ca3c_3.conda",
+        "md5": "17871e9fb5f7e0e8f29b3e41ddc3a526",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/gcc_linux-64-11.2.0-h931ca3c_3.conda",
+        "sha256": "acea94ee85b68a056a70ed995ac561ef60ce182cff62bec39f4ddeab3f25c43f",
+        "depends": [
+          "binutils_linux-64 2.40.0 h06a4308_3",
+          "gcc_impl_linux-64 11.2.0.*",
+          "sysroot_linux-64"
+        ],
+        "constrains": [],
+        "license": "BSD-3-Clause",
+        "timestamp": 1773842523000,
+        "size": 27051
+      },
+      {
+        "name": "ld_impl_linux-64",
+        "version": "2.40",
+        "build": "h12ee557_0",
+        "build_number": 0,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "ld_impl_linux-64-2.40-h12ee557_0.conda",
+        "md5": "ee672b5f635340734f58d618b7bca024",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/ld_impl_linux-64-2.40-h12ee557_0.conda",
+        "sha256": "07137855558e3749fc88812644ab30fc543bc31bcf274403e1a23764bed78127",
+        "depends": [],
+        "constrains": [
+          "binutils_impl_linux-64 2.40"
+        ],
+        "license": "GPL-3.0-only",
+        "timestamp": 1727336193000,
+        "size": 726762
+      },
+      {
+        "name": "gxx_impl_linux-64",
+        "version": "11.2.0",
+        "build": "h1234567_1",
+        "build_number": 1,
+        "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+        "subdir": "linux-64",
+        "fn": "gxx_impl_linux-64-11.2.0-h1234567_1.conda",
+        "md5": "ec50e36f61b272654fc17378c7b0b33d",
+        "url": "https://repo.anaconda.com/pkgs/main/linux-64/gxx_impl_linux-64-11.2.0-h1234567_1.conda",
+        "sha256": "304b012f0a67f19f812e9dc02ed8d601b048e608e82bbab98c589eb0595c1459",
+        "depends": [
+          "gcc_impl_linux-64 11.2.0 h1234567_1",
+          "libstdcxx-devel_linux-64 11.2.0 h1234567_1",
+          "sysroot_linux-64"
+        ],
+        "constrains": [],
+        "license": "GPL-3.0-only WITH GCC-exception-3.1",
+        "timestamp": 1654091011000,
+        "size": 11142713
+      }
+    ],
+    "PREFIX": "/home/samn/jne_replay_forensics_2026-11-10/compiler-gcc11-01",
+    "LINK": [
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 0,
+        "build_string": "main",
+        "channel": "pkgs/main",
+        "dist_name": "_libgcc_mutex-0.1-main",
+        "name": "_libgcc_mutex",
+        "platform": "linux-64",
+        "version": "0.1"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 52,
+        "build_string": "52_gnu",
+        "channel": "pkgs/main",
+        "dist_name": "_openmp_mutex-5.1-52_gnu",
+        "name": "_openmp_mutex",
+        "platform": "linux-64",
+        "version": "5.1"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 10,
+        "build_string": "haa98f57_10",
+        "channel": "pkgs/main",
+        "dist_name": "_sysroot_linux-64_curr_repodata_hack-3-haa98f57_10",
+        "name": "_sysroot_linux-64_curr_repodata_hack",
+        "platform": "noarch",
+        "version": "3"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 0,
+        "build_string": "h12ee557_0",
+        "channel": "pkgs/main",
+        "dist_name": "ld_impl_linux-64-2.40-h12ee557_0",
+        "name": "ld_impl_linux-64",
+        "platform": "linux-64",
+        "version": "2.40"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 1,
+        "build_string": "h1234567_1",
+        "channel": "pkgs/main",
+        "dist_name": "libgcc-devel_linux-64-11.2.0-h1234567_1",
+        "name": "libgcc-devel_linux-64",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 1,
+        "build_string": "h1234567_1",
+        "channel": "pkgs/main",
+        "dist_name": "libstdcxx-devel_linux-64-11.2.0-h1234567_1",
+        "name": "libstdcxx-devel_linux-64",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 1,
+        "build_string": "h1234567_1",
+        "channel": "pkgs/main",
+        "dist_name": "libstdcxx-ng-11.2.0-h1234567_1",
+        "name": "libstdcxx-ng",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 10,
+        "build_string": "h57e8cba_10",
+        "channel": "pkgs/main",
+        "dist_name": "kernel-headers_linux-64-3.10.0-h57e8cba_10",
+        "name": "kernel-headers_linux-64",
+        "platform": "noarch",
+        "version": "3.10.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 1,
+        "build_string": "h1234567_1",
+        "channel": "pkgs/main",
+        "dist_name": "libgcc-ng-11.2.0-h1234567_1",
+        "name": "libgcc-ng",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 1,
+        "build_string": "h1234567_1",
+        "channel": "pkgs/main",
+        "dist_name": "libgomp-11.2.0-h1234567_1",
+        "name": "libgomp",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 10,
+        "build_string": "h57e8cba_10",
+        "channel": "pkgs/main",
+        "dist_name": "sysroot_linux-64-2.17-h57e8cba_10",
+        "name": "sysroot_linux-64",
+        "platform": "noarch",
+        "version": "2.17"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 0,
+        "build_string": "h5293946_0",
+        "channel": "pkgs/main",
+        "dist_name": "binutils_impl_linux-64-2.40-h5293946_0",
+        "name": "binutils_impl_linux-64",
+        "platform": "linux-64",
+        "version": "2.40"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 3,
+        "build_string": "h06a4308_3",
+        "channel": "pkgs/main",
+        "dist_name": "binutils_linux-64-2.40.0-h06a4308_3",
+        "name": "binutils_linux-64",
+        "platform": "linux-64",
+        "version": "2.40.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 1,
+        "build_string": "h1234567_1",
+        "channel": "pkgs/main",
+        "dist_name": "gcc_impl_linux-64-11.2.0-h1234567_1",
+        "name": "gcc_impl_linux-64",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 3,
+        "build_string": "h931ca3c_3",
+        "channel": "pkgs/main",
+        "dist_name": "gcc_linux-64-11.2.0-h931ca3c_3",
+        "name": "gcc_linux-64",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 1,
+        "build_string": "h1234567_1",
+        "channel": "pkgs/main",
+        "dist_name": "gxx_impl_linux-64-11.2.0-h1234567_1",
+        "name": "gxx_impl_linux-64",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      },
+      {
+        "base_url": "https://repo.anaconda.com/pkgs/main",
+        "build_number": 3,
+        "build_string": "h06a4308_3",
+        "channel": "pkgs/main",
+        "dist_name": "gxx_linux-64-11.2.0-h06a4308_3",
+        "name": "gxx_linux-64",
+        "platform": "linux-64",
+        "version": "11.2.0"
+      }
+    ]
+  },
+  "prefix": "/home/samn/jne_replay_forensics_2026-11-10/compiler-gcc11-01",
+  "dry_run": true
+}

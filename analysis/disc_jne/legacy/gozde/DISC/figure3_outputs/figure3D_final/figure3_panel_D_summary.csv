@@ -1,0 +1,11 @@
+population,mean_percent,sem_percent,n_trials,metric
+L2/3 PT,5.888095804,0.1356324546,25,rate_per_neuron
+L4 SS,5.26489779,0.1461099968,25,rate_per_neuron
+L4 PT,5.389587188,0.1313443763,25,rate_per_neuron
+L5 IT,0.1333405793,0.02566623275,25,rate_per_neuron
+L5 PT,0.2638747657,0.01267296956,25,rate_per_neuron
+L6 CT,1.981309458,0.115886266,25,rate_per_neuron
+PV,6.581721212,0.3132390511,25,rate_per_neuron
+SST,25.86253378,0.3891484342,25,rate_per_neuron
+VIP,24.3673857,0.198165478,25,rate_per_neuron
+IN-Other,24.26725373,0.1838553673,25,rate_per_neuron

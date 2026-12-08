@@ -1,0 +1,58 @@
+{
+  "source/figure2bcversion2.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/legacy/gozde/DISC/figure2bcversion2.py",
+    "sha256": "1fa24aad03d562813d503c898a1fc699f565e65e4282df3505b915c78c7d5988"
+  },
+  "source/sim_utils.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/legacy/gozde/DISC/sim_utils.py",
+    "sha256": "733fc41f1b4a5a75ccb5edf5474d6da0a58a7df177624eaf60aee7c2a44f9aab"
+  },
+  "source/fig2_polished_runner.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/fig2_polished_runner.py",
+    "sha256": "7d256a389a0863622c37e337d0e7fa10ffb729b083b0331951f1882c69bb4eb5"
+  },
+  "source/mne.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/compat/mne.py",
+    "sha256": "d183c73280adef6b45eadaea2769975b57dc905a218949db910cbf2a4b6664e3"
+  },
+  "source/common.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/common.py",
+    "sha256": "8baa8d37b76d5582f5bca4a22971f3bf65bcf82a25bc1eaa545924d3b1871287"
+  },
+  "reference/fig2_inputs.csv": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/manifests/fig2_inputs.csv",
+    "sha256": "4bd8444be5040a97e46657ed11068c92639a15701be6bae9a22af2e42ae21c04"
+  },
+  "reference/fig2_final_input_hashes.txt": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/reproduced/fig2_final_input_hashes.txt",
+    "sha256": "7fd3862777422d9ad4a4e3b5ae0d632f36a8caf3b43b42b3ac511d62b677aa87"
+  },
+  "reference/fig2_final_method.json": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/reproduced/fig2_final_method.json",
+    "sha256": "8f288f90262e57dde77df15e5a21454c69c7c3706b36dfc6917c090196ce3107"
+  },
+  "reference/summary.csv": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/reproduced/figure2_final_panels/figure2_response_metrics_summary_0_25ms.csv",
+    "sha256": "f0d15463a443338074882c9fda40c732d68b86eb5dd73e4d231b2fa0dd868424"
+  },
+  "reference/trials.csv": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/reproduced/figure2_final_panels/figure2_response_metrics_trial_level_0_25ms.csv",
+    "sha256": "10ab5a7fc4a81432b7e3cc1cbb69e96cae2b7575b6253c027f25fee4a9b77409"
+  },
+  "source/fig2_panel_a_final.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/fig2_panel_a_final.py",
+    "sha256": "c8b2c1d5ea99bebc46cb9ee3ae0dd7778af5f11642319d4e360151f960e2f708"
+  },
+  "source/config.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/config.py",
+    "sha256": "2b89208b18342b6cbfa6c03f039fc4b2e3af725f193e61c982fd6a08872a9f33"
+  },
+  "source/legacy/gozde/DISC/figure2_panel_A.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/legacy/gozde/DISC/figure2_panel_A.py",
+    "sha256": "d3ef298e741eb59f0e156ac52d23983cc61ff588ed24e92666d1c0b95634ae3f"
+  },
+  "reference/existing_pipeline_tests.py": {
+    "source": "/home/samn/disc_jne_audit_2026-09-01/A1-disc-jne-replay-forensics/analysis/disc_jne/tests/test_disc_jne.py",
+    "sha256": "0e71f2956d84ef70a4fc42ce47e9602da542a11103374ac9c6d5d986b313dd40"
+  }
+}

@@ -1,0 +1,64 @@
+Offline population-LFP reconstruction validation
+========================================================================
+Trial directory: /home/aland/data/peak_trial_1
+Cells processed: 12908
+Populations: 43
+Time samples: 2000
+Electrodes: 20
+
+Comparison with stored total LFP
+------------------------------------------------------------------------
+Raw correlation: 1
+Raw normalized RMSE: 4.49675386385e-15
+Stored RMS: 0.609613780671
+Reconstructed RMS: 0.609613780671
+Maximum absolute error: 4.52970994047e-14
+Best scalar fit: 1
+Scaled correlation: 1
+Scaled normalized RMSE: 4.49675386385e-15
+
+Population counts
+------------------------------------------------------------------------
+CT5A         cells=   359 segments=    2154
+CT5B         cells=   471 segments=    2826
+CT6          cells=  1009 segments=    6054
+HTC          cells=    38 segments=      38
+IRE          cells=   155 segments=     155
+IREM         cells=   155 segments=     155
+IT2          cells=   338 segments=    2028
+IT3          cells=  4461 segments=   26766
+IT5A         cells=   359 segments=    2154
+IT5B         cells=   471 segments=    2826
+IT6          cells=  1009 segments=    6054
+ITP4         cells=   837 segments=    5022
+ITS4         cells=   837 segments=    5022
+NGF1         cells=   151 segments=     302
+NGF2         cells=    11 segments=      22
+NGF3         cells=   150 segments=     300
+NGF4         cells=    14 segments=      28
+NGF5A        cells=     8 segments=      16
+NGF5B        cells=    24 segments=      48
+NGF6         cells=    38 segments=      76
+PT5B         cells=   471 segments=    2826
+PV2          cells=    13 segments=      39
+PV3          cells=   176 segments=     528
+PV4          cells=    93 segments=     279
+PV5A         cells=    73 segments=     219
+PV5B         cells=   134 segments=     402
+PV6          cells=    84 segments=     252
+SOM2         cells=     5 segments=      15
+SOM3         cells=    70 segments=     210
+SOM4         cells=    24 segments=      72
+SOM5A        cells=    43 segments=     129
+SOM5B        cells=   112 segments=     336
+SOM6         cells=    63 segments=     189
+TC           cells=   116 segments=     116
+TCM          cells=   155 segments=     155
+TI           cells=    51 segments=     102
+TIM          cells=    51 segments=     102
+VIP2         cells=    16 segments=      80
+VIP3         cells=   211 segments=    1055
+VIP4         cells=    13 segments=      65
+VIP5A        cells=    10 segments=      50
+VIP5B        cells=    17 segments=      85
+VIP6         cells=    12 segments=      60

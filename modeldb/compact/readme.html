@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Macaque A1 compact model</title><style>body{max-width:56em;margin:3em auto;padding:0 1em;font:16px/1.6 sans-serif}pre{padding:1em;background:#f5f5f5;overflow:auto}</style></head><body>
+<h1>Macaque A1 model: compact ModelDB package</h1>
+<p>This package provides the macaque auditory thalamocortical network for <em>Biophysical modeling reveals how recording geometry shapes representations of cortical activity</em> (Journal of Neural Engineering, JNE-111666, provisionally accepted for publication). It contains 12,908 cells in 43 populations and records spikes, extracellular potentials and segment membrane currents. The model builds on <a href="https://doi.org/10.1016/j.celrep.2023.113378">Dura-Bernal et al. (2023)</a>.</p>
+<h2>Contents and scope</h2>
+<p>The complete runnable model, cell/connectivity assets, 111 mechanisms, all 104 configurations, saved configurations, dependency overlays and Peak trial 1 numerical reference are included. The compact profile also includes a small native-time LFP example comparing stored reference and reproduced traces.</p>
+<p>The full Figure 2–3 numerical analysis package, including the large precomputed Figure 2 inputs, is maintained separately in the <a href="https://github.com/NathanKlineInstitute/A1-DiSc-JNE">NKI GitHub repository</a>. This compact archive does not reproduce the complete manuscript Figures 2 or 3. It can run the model and generate the included reference LFP comparison described below. See <a href="FIGURES.md">figure scope</a> and <a href="PROVENANCE.md">source provenance</a>.</p>
+<h2>Requirements and compilation</h2>
+<p>Use Linux x86-64 with Python 3.7.6, NEURON 8.2.6, customized NetPyNE 1.0.7, Open MPI 4.0.2 and the pinned GCC/G++ 11.2 compiler. <a href="environment/README.md">Environment instructions</a> give the full pinned dependency recipe. Dependencies and compiler archives are installed separately; no additional model repository or precomputed figure dataset is needed to execute the model.</p>
+<p>Create and activate the environment:</p>
+<pre><code>conda env create --prefix /path/to/new/environment --file environment/environment.yml
+conda activate /path/to/new/environment
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export MPLBACKEND=Agg PYTHONDONTWRITEBYTECODE=1
+python tools/verify_compact.py
+python tools/validate_compact.py
+python tools/bootstrap_runtime.py</code></pre>
+<p>Prepare the pinned compiler using a Conda base Python that provides conda and conda_package_handling, then compile with the activated model Python:</p>
+<pre><code>/path/to/conda-base/bin/python tools/prepare_compiler.py --workspace /path/to/new/compiler
+python tools/compile_mechanisms.py --cc /path/to/new/compiler/prefix/bin/x86_64-conda-linux-gnu-gcc --cxx /path/to/new/compiler/prefix/bin/x86_64-conda-linux-gnu-g++
+python tools/probe_configurations.py</code></pre>
+<p>Compilation preserves the verified mechanism registration and link order. Bootstrap verifies 102 NetPyNE source files and restores eight overlays into the local build tree without altering installed packages. The complete model and configuration sources retain the scientific implementation and parameters of the full package.</p>
+<h2>Small execution test</h2>
+<pre><code>mpiexec --bind-to none -n 2 python run.py --mode smoke --output /path/to/new/smoke
+python tools/validate_output.py /path/to/new/smoke</code></pre>
+<p>This runs 5 ms with one cell per population: 43 cells, 155 segments and 50 recorded samples in the checked runtime. It tests installation, MPI execution and recording, not full auditory-response reproduction. Select available logical CPU IDs with the optional --cpus argument when sharing a host. Every output directory must be new.</p>
+<h2>Full simulation</h2>
+<pre><code>mpiexec --bind-to none -n 48 python run.py --mode manuscript --trial peak_trial_1 --output /path/to/new/peak1
+python tools/validate_output.py /path/to/new/peak1
+python tools/compare_reference.py /path/to/new/peak1 reference/peak_trial_1_reference.npz --output /path/to/new/comparison</code></pre>
+<p>Peak trial 1 uses 12,908 cells, 69,412 segments, 3,600 ms duration, 0.05 ms integration step, 0.1 ms recording step and stimulus onset at 3,000 ms. The validated allocation used 48 MPI ranks on 32 physical cores plus 16 SMT siblings. The recorded run and export took about 40 minutes and produced approximately 31 GB of native output; resource use varies by machine. Exact agreement was established for this trial in the qualified runtime, not arbitrary compilers or rank counts. <a href="REPRODUCIBILITY.md">Reproducibility</a> distinguishes the included crop comparison from complete-field validation.</p>
+<h2>Included LFP example</h2>
+<pre><code>python data/figures/scripts/render_source_rebuild.py data/figures/peak1 /path/to/new/lfp-example</code></pre>
+<p>This renders the stored native-time Peak trial 1 LFP traces and checks exact agreement between the two included arrays. It does not run a new simulation or reproduce the complete Figure 2–3 analyses. <a href="docs/RUNNING.md">Running instructions</a> summarize the supported validation commands.</p>
+<h2>Related work, citation and license</h2>
+<ul>
+<li><a href="https://github.com/NathanKlineInstitute/A1-DiSc-JNE">Complete NKI model and Figures 2–3 package</a></li>
+<li><a href="https://github.com/NathanKlineInstitute/A1-DiSc-NHP">Experimental Figure 5</a></li>
+<li><a href="https://github.com/TBBL-UTHealth/NetPyNE-DiSc-A1">UTH simulated devices, Figure 4 and S9</a></li>
+<li><a href="https://github.com/NathanKlineInstitute/Macaque_auditory_thalamocortical_model_data">Published 2023 model</a></li>
+<li><a href="CITATION.md">Citation</a> and the <a href="LICENSE">MIT license</a> with its <a href="LICENSE_INFORMATION.md">scope and third-party notices</a></li>
+</ul>
+<p>Experimental hardware had 128 available contacts, 64 wired/recorded and 64 unwired. UTH separately simulates 128 contacts. The 8×8 experimental representation does not define the physical wiring map. Neither experimental recordings nor UTH lead fields are included here.</p>
+<h2>Contributors</h2>
+<p>Alan Diaz-Montiel implemented, ran the model and simulation/recording workflow, analyzed data, and generated visualizations. Gözde Ünal analyzed model outputs and generated visualizations. Salvador Dura-Bernal and Samuel Neymotin led the A1 model development, data analysis, and conceptualization.</p>
+</body></html>

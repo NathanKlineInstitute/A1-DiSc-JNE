@@ -1,0 +1,55 @@
+{
+  "baseline_window_ms_half_open": [
+    -50.0,
+    0.0
+  ],
+  "biological_stimulus_onset_ms": 3000.0,
+  "black_waveforms": {
+    "global_display_scale": 20.0,
+    "label": "LFP (one global scale)",
+    "normalization": "none",
+    "signal": "mean baseline-corrected LFP at corresponding depths"
+  },
+  "csd_heatmap": "mean baseline-corrected CSD, shared color scale",
+  "display_window_ms": [
+    -25.0,
+    50.0
+  ],
+  "figure": 2,
+  "legacy_crop_stimulus_onset_ms": 100.0,
+  "legacy_source_sha256": "1fa24aad03d562813d503c898a1fc699f565e65e4282df3505b915c78c7d5988",
+  "manifest_sha256": "4bd8444be5040a97e46657ed11068c92639a15701be6bae9a22af2e42ae21c04",
+  "mua": {
+    "aggregation": "mean over contacts",
+    "baseline": "per-contact prestimulus mean",
+    "clip_negative_to_zero": true,
+    "filter": "fourth-order zero-phase Butterworth",
+    "gaussian_sigma_ms": 1.0,
+    "highpass_hz": 300.0,
+    "rectification": "full-wave absolute value",
+    "source": "total extracellular LFP",
+    "term": "model-derived MUA envelope"
+  },
+  "numeric_comparison": "fig2_final_numeric_comparison.json",
+  "polish_runner_sha256": "7d256a389a0863622c37e337d0e7fa10ffb729b083b0331951f1882c69bb4eb5",
+  "replication": {
+    "condition_specific_connectivity_realizations": 4,
+    "matched_baselines": 4,
+    "sem_over": "stochastic stimulus/input realizations within condition",
+    "stimulus_input_realizations_per_condition": 25
+  },
+  "response_window_ms": [
+    0.0,
+    25.0
+  ],
+  "sampling_rate_hz": 10000.0,
+  "software": {
+    "matplotlib": "3.5.3",
+    "numpy": "1.21.6",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-debian-trixie-sid",
+    "python": "3.7.6",
+    "scipy": "1.7.3"
+  },
+  "source_variable": "simData['LFP'] total extracellular LFP",
+  "status": "display-only polish of the frozen audited calculation"
+}

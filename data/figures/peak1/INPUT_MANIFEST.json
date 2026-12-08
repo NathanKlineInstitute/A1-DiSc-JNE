@@ -1,0 +1,22 @@
+{
+  "classification": "NATIVE_TIME_SOURCE_REBUILT_PEAK1_DEMONSTRATION",
+  "inputs": {
+    "historical": {
+      "path": "/home/samn/disc_jne_audit_2026-09-01/replay_forensics_private/historical-uncropped/compact_evidence.npz",
+      "sha256": "e4f0b659b13994a7edb28f2ba64496c2e86e5b6cc7b28e615d9222ae17969242"
+    },
+    "source_rebuilt48": {
+      "path": "/home/samn/disc_jne_audit_2026-09-01/replay_forensics_private/ordered_full48/results/compact/compact_evidence.npz",
+      "sha256": "e4f0b659b13994a7edb28f2ba64496c2e86e5b6cc7b28e615d9222ae17969242"
+    }
+  },
+  "files": {
+    "source_rebuild_lfp.npz": "bd1fee7bc63f1fc0e106cab5a799c81c9c611140a0e92b8a28d5f3f9f4b230db"
+  },
+  "window_ms_half_open": [
+    -25,
+    50
+  ],
+  "native_clock": "(index+1)*0.1 ms, minus onset3000ms",
+  "no_temporal_alignment": true
+}

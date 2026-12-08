@@ -1,0 +1,198 @@
+{
+  "pass": true,
+  "validation_category": "B_runtime_structure",
+  "historical_result_agreement": "NOT_ASSESSED_BY_THIS_VALIDATOR",
+  "mode": "smoke",
+  "checks": [
+    {
+      "name": "all_native_populations_present",
+      "pass": true,
+      "detail": {
+        "NGF1": 1,
+        "IT2": 1,
+        "SOM2": 1,
+        "PV2": 1,
+        "VIP2": 1,
+        "NGF2": 1,
+        "IT3": 1,
+        "SOM3": 1,
+        "PV3": 1,
+        "VIP3": 1,
+        "NGF3": 1,
+        "ITP4": 1,
+        "ITS4": 1,
+        "SOM4": 1,
+        "PV4": 1,
+        "VIP4": 1,
+        "NGF4": 1,
+        "IT5A": 1,
+        "CT5A": 1,
+        "SOM5A": 1,
+        "PV5A": 1,
+        "VIP5A": 1,
+        "NGF5A": 1,
+        "IT5B": 1,
+        "CT5B": 1,
+        "PT5B": 1,
+        "SOM5B": 1,
+        "PV5B": 1,
+        "VIP5B": 1,
+        "NGF5B": 1,
+        "IT6": 1,
+        "CT6": 1,
+        "SOM6": 1,
+        "PV6": 1,
+        "VIP6": 1,
+        "NGF6": 1,
+        "TC": 1,
+        "TCM": 1,
+        "HTC": 1,
+        "IRE": 1,
+        "IREM": 1,
+        "TI": 1,
+        "TIM": 1
+      }
+    },
+    {
+      "name": "simulation_reached_configured_duration",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration_matches_saved_science",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "LFP_shape",
+      "pass": true,
+      "detail": [
+        50,
+        20
+      ]
+    },
+    {
+      "name": "LFP_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "membrane_current_keys_equal_geometry_keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_current_arrays_match_geometry_and_sampling",
+      "pass": true,
+      "detail": {
+        "cells": 43,
+        "segments": 155,
+        "samples": 50,
+        "units": "nA",
+        "orientation": "time_by_segment"
+      }
+    },
+    {
+      "name": "all_segment_coordinates_finite_and_paired",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "somatic_voltage_recordings_exist",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "spike_id_time_lengths_match",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "spikes_within_simulation_interval",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "spike_gids_exist",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "dipole_recordings_exist",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "smoke_only_one_cell_per_native_population",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "smoke_not_a_manuscript_reproduction",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "population_counts": {
+    "NGF1": 1,
+    "IT2": 1,
+    "SOM2": 1,
+    "PV2": 1,
+    "VIP2": 1,
+    "NGF2": 1,
+    "IT3": 1,
+    "SOM3": 1,
+    "PV3": 1,
+    "VIP3": 1,
+    "NGF3": 1,
+    "ITP4": 1,
+    "ITS4": 1,
+    "SOM4": 1,
+    "PV4": 1,
+    "VIP4": 1,
+    "NGF4": 1,
+    "IT5A": 1,
+    "CT5A": 1,
+    "SOM5A": 1,
+    "PV5A": 1,
+    "VIP5A": 1,
+    "NGF5A": 1,
+    "IT5B": 1,
+    "CT5B": 1,
+    "PT5B": 1,
+    "SOM5B": 1,
+    "PV5B": 1,
+    "VIP5B": 1,
+    "NGF5B": 1,
+    "IT6": 1,
+    "CT6": 1,
+    "SOM6": 1,
+    "PV6": 1,
+    "VIP6": 1,
+    "NGF6": 1,
+    "TC": 1,
+    "TCM": 1,
+    "HTC": 1,
+    "IRE": 1,
+    "IREM": 1,
+    "TI": 1,
+    "TIM": 1
+  },
+  "spikes": 3,
+  "samples": 50,
+  "segments": 155,
+  "output_files": {
+    "simConfig.pkl": {
+      "bytes": 27047
+    },
+    "simData.pkl": {
+      "bytes": 551190
+    },
+    "cellsData.pkl": {
+      "bytes": 22704
+    },
+    "popsData.pkl": {
+      "bytes": 2731
+    }
+  }
+}

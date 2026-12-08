@@ -1,0 +1,7 @@
+# Model provenance
+
+The compact package selects model-execution components from the [complete NKI model](https://github.com/NathanKlineInstitute/A1-DiSc-JNE), whose scientific baseline is commit 8e1bea2f3f137e18fadb0c45cfb9577c67dcee76. Model source, mechanisms, connectivity, parameters, all 104 configurations, saved configurations, dependency overlays and execution helpers are unchanged. The original model sources and notices are under legacy/model; the runnable entrypoint adaptation is documented in [MODEL_PORTABILITY.diff](verification/MODEL_PORTABILITY.diff).
+
+[MODEL_SOURCE_INVENTORY.json](verification/MODEL_SOURCE_INVENTORY.json), [MODEL_RELEASE_HASHES.json](verification/MODEL_RELEASE_HASHES.json) and [configs/manifest.json](configs/manifest.json) identify the scientific inputs. The packaged source commit is in PACKAGE_METADATA.json, and CHECKSUMS.json identifies each distributed file. COMPACT_PROFILE.json records the source selection; its override origins are paths in the full GitHub repository, not additional runtime requirements.
+
+The Peak trial 1 reference is retained for comparison with a new full simulation. The small [LFP example](FIGURES.md) contains stored native-time reference and reproduced traces. Precomputed Figure 2 and Figure 3 numerical analysis datasets are outside the compact profile and remain available in the complete repository. [Citation](CITATION.md) preserves contributors and the 2023 model lineage.

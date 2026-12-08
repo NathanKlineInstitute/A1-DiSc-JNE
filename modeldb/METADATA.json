@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "title": "A1 model for the DiSc/UPROBE study",
+  "manuscript": "JNE-111666; provisionally accepted for publication",
+  "nki_url": "https://github.com/NathanKlineInstitute/A1-DiSc-JNE",
+  "nhp_url": "https://github.com/NathanKlineInstitute/A1-DiSc-NHP",
+  "uth_url": "https://github.com/TBBL-UTHealth/NetPyNE-DiSc-A1",
+  "published_2023_model_repository": "https://github.com/NathanKlineInstitute/Macaque_auditory_thalamocortical_model_data",
+  "contributions": "Alan Diaz-Montiel implemented, ran the model and simulation/recording workflow, analyzed data, and generated visualizations. Gözde Ünal analyzed model outputs and generated visualizations. Salvador Dura-Bernal and Samuel Neymotin led the A1 model development, data analysis, and conceptualization.",
+  "reference_simulation": {
+    "trial": "peak_trial_1",
+    "mpi_ranks": 48,
+    "duration_ms": 3600,
+    "dt_ms": 0.05,
+    "record_step_ms": 0.1
+  },
+  "experimental_contacts": {
+    "available": 128,
+    "recorded": 64,
+    "unwired": 64,
+    "wiring_map": "not specified"
+  },
+  "simulated_UTH_contacts": 128,
+  "license_information": "LICENSE_INFORMATION.md"
+}

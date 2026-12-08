@@ -1,0 +1,23 @@
+/build/
+/outputs/
+/uth_trials/
+/releases/
+__pycache__/
+*.pyc
+*.so
+*.o
+*.zip
+/CHECKSUMS.json
+
+# Local credentials, environments and raw recordings
+.env
+.env.*
+*.pem
+*.key
+/.ssh/
+/.aws/
+/data/raw/
+/raw/
+*.ns[1-6]
+*.nev
+*.edf

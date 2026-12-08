@@ -1,0 +1,11 @@
+population,mean_percent,sem_percent,n_trials,metric
+L2/3 IT,54.85971932,1.49197602,25,mean_envelope
+L4 SS,8.135931933,0.9111791451,25,mean_envelope
+L4 IT,8.790542539,0.9112140604,25,mean_envelope
+L5 IT,7.088197699,0.254095626,25,mean_envelope
+L5 PT,0.2485813047,0.007318098116,25,mean_envelope
+Deep-layer IT/CT,6.394708877,0.3329216717,25,mean_envelope
+PV,2.02266406,0.05792240014,25,mean_envelope
+SST,2.969019621,0.1034725753,25,mean_envelope
+VIP,1.448091738,0.04581641775,25,mean_envelope
+NGF,8.042542909,0.1580673675,25,mean_envelope

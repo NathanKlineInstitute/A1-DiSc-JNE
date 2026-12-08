@@ -1,0 +1,424 @@
+{
+  "files": {
+    "netpyne/__init__.py": {
+      "historical": "ebff38d3c08d44e464b66bf6858daa567526512b7042b9685ecdaed8b690c920",
+      "upstream": "ebff38d3c08d44e464b66bf6858daa567526512b7042b9685ecdaed8b690c920"
+    },
+    "netpyne/analysis/__init__.py": {
+      "historical": "16f6afe71227fa15d35da733f89e9deb45cd2f4b56842185d4cce7cf51542553",
+      "upstream": "16f6afe71227fa15d35da733f89e9deb45cd2f4b56842185d4cce7cf51542553"
+    },
+    "netpyne/analysis/csd.py": {
+      "historical": "a807e44bdd22d29a44fc70723786b027bd7ad9f3003e2817a9bc6c685273c559",
+      "upstream": "a807e44bdd22d29a44fc70723786b027bd7ad9f3003e2817a9bc6c685273c559"
+    },
+    "netpyne/analysis/csd_legacy.py": {
+      "historical": "27db7bc6f5b6f8925664e75cccdf888bcb3c5a1bd00cb66fd18ed91b330814e6",
+      "upstream": "27db7bc6f5b6f8925664e75cccdf888bcb3c5a1bd00cb66fd18ed91b330814e6"
+    },
+    "netpyne/analysis/dipole.py": {
+      "historical": "cf08f78edf2f9aa5fbd6de49030debcea16faee95fee0f5c24b227ef2741265e",
+      "upstream": "cf08f78edf2f9aa5fbd6de49030debcea16faee95fee0f5c24b227ef2741265e"
+    },
+    "netpyne/analysis/filter.py": {
+      "historical": "c5e448b9caa9b53fc8376d1909e64fe485b0980f12bc71972571ad6a53ecfa51",
+      "upstream": "c5e448b9caa9b53fc8376d1909e64fe485b0980f12bc71972571ad6a53ecfa51"
+    },
+    "netpyne/analysis/info.py": {
+      "historical": "cda0841dc3df191f467fd7f5d1c5198b6328d384d2027cc43b75b61b97bf3c74",
+      "upstream": "cda0841dc3df191f467fd7f5d1c5198b6328d384d2027cc43b75b61b97bf3c74"
+    },
+    "netpyne/analysis/interactive.py": {
+      "historical": "a3f7e70bac41c824d174dc92b3b5243273bff4343a223c530a9052c977ab9600",
+      "upstream": "a3f7e70bac41c824d174dc92b3b5243273bff4343a223c530a9052c977ab9600"
+    },
+    "netpyne/analysis/lfp.py": {
+      "historical": "38b614303d3ce32e6bf34fedadc43d0f40214afd708436e297390d801e1c4cc0",
+      "upstream": "38b614303d3ce32e6bf34fedadc43d0f40214afd708436e297390d801e1c4cc0"
+    },
+    "netpyne/analysis/lfp_orig.py": {
+      "historical": "10ef7b892b0d4cafcfc1a25b964e444d15f8b81a0591b008d66896b579e79b14",
+      "upstream": "10ef7b892b0d4cafcfc1a25b964e444d15f8b81a0591b008d66896b579e79b14"
+    },
+    "netpyne/analysis/mapping.py": {
+      "historical": "508060ebd384af739e1b4050e7613eea9f5eec10b9d10380664354d219ac77b2",
+      "upstream": "508060ebd384af739e1b4050e7613eea9f5eec10b9d10380664354d219ac77b2"
+    },
+    "netpyne/analysis/network.py": {
+      "historical": "066fd347431518c1f487c997d48f8c32af4b7d49d1c31f00c0a37f3fe80a25d3",
+      "upstream": "066fd347431518c1f487c997d48f8c32af4b7d49d1c31f00c0a37f3fe80a25d3"
+    },
+    "netpyne/analysis/rxd.py": {
+      "historical": "9bb2fa3727e66ac1a52d5a5d8ee02b00095c07a47fd59319dfa8ada2afe9355b",
+      "upstream": "9bb2fa3727e66ac1a52d5a5d8ee02b00095c07a47fd59319dfa8ada2afe9355b"
+    },
+    "netpyne/analysis/spikes.py": {
+      "historical": "751a68fde7d7ad80d6ed9a1a305241a38501ef302b288b49eba2bfaf5c59d1e9",
+      "upstream": "751a68fde7d7ad80d6ed9a1a305241a38501ef302b288b49eba2bfaf5c59d1e9"
+    },
+    "netpyne/analysis/spikes_legacy.py": {
+      "historical": "a60f5b1040a777621ff4ab5f3e51687e589087f668072207814cac14940d975c",
+      "upstream": "a60f5b1040a777621ff4ab5f3e51687e589087f668072207814cac14940d975c"
+    },
+    "netpyne/analysis/tools.py": {
+      "historical": "4f2edecc1b59c2460719a38e9a64057ca3187e9d437a8480076f6cc5cd2ee404",
+      "upstream": "4f2edecc1b59c2460719a38e9a64057ca3187e9d437a8480076f6cc5cd2ee404"
+    },
+    "netpyne/analysis/traces.py": {
+      "historical": "bdaa637e1efeec39d6ba67769c3cd5cf3f55d0b22c0f4013b51c4fec4fdc1837",
+      "upstream": "bdaa637e1efeec39d6ba67769c3cd5cf3f55d0b22c0f4013b51c4fec4fdc1837"
+    },
+    "netpyne/analysis/utils.py": {
+      "historical": "fadcfc4da1bf580bdfb4768acbf600484859c4943308baed5d866a93b7e628a9",
+      "upstream": "fadcfc4da1bf580bdfb4768acbf600484859c4943308baed5d866a93b7e628a9"
+    },
+    "netpyne/analysis/wrapper.py": {
+      "historical": "f7c44b0f223b6d3e012b041b8b2338ac1c451c2c9519dc2cfc23de24c928661a",
+      "upstream": "f7c44b0f223b6d3e012b041b8b2338ac1c451c2c9519dc2cfc23de24c928661a"
+    },
+    "netpyne/batch/__init__.py": {
+      "historical": "a85a26641eabe477f8b6389723cd5a3e62ffeee11371e8d7ac2a43bba2554443",
+      "upstream": "a85a26641eabe477f8b6389723cd5a3e62ffeee11371e8d7ac2a43bba2554443"
+    },
+    "netpyne/batch/asd_parallel.py": {
+      "historical": "ccf6bf9b7c0bd05644fd03a40ab1e6e8e743f025c1ca5c11e1b7a48849bd0c09",
+      "upstream": "ccf6bf9b7c0bd05644fd03a40ab1e6e8e743f025c1ca5c11e1b7a48849bd0c09"
+    },
+    "netpyne/batch/batch.py": {
+      "historical": "9bb56fa4808b0f278a1e63ad5233f24b6011eec7be72e2f33dd1fe2270da3c73",
+      "upstream": "c9dbe6df80567e0c35b2be581608cc71f629d3b7d8bf71273ccf2e265e60902f"
+    },
+    "netpyne/batch/evol.py": {
+      "historical": "bfc76d0097133ae4649cc73ab17a3c1b8fe34577c2e24afb147b4a1b05915d80",
+      "upstream": "bfc76d0097133ae4649cc73ab17a3c1b8fe34577c2e24afb147b4a1b05915d80"
+    },
+    "netpyne/batch/grid.py": {
+      "historical": "6f72337a989b2e16b830c1fd6d7df67943da0e070ce2243f5851f091d3aed93a",
+      "upstream": "6f72337a989b2e16b830c1fd6d7df67943da0e070ce2243f5851f091d3aed93a"
+    },
+    "netpyne/batch/optuna_parallel.py": {
+      "historical": "6f5ae207c52d2da87692967f5dc7f4eaa2fa47e49fb87aa25efe9e05fdadd948",
+      "upstream": "6f5ae207c52d2da87692967f5dc7f4eaa2fa47e49fb87aa25efe9e05fdadd948"
+    },
+    "netpyne/batch/sbi_parallel.py": {
+      "historical": "d9bfc0421ec7fb5ef37b55bd9266cd87d1a27a45df5bd37d4ea5c5d2137b1c77",
+      "upstream": "d9bfc0421ec7fb5ef37b55bd9266cd87d1a27a45df5bd37d4ea5c5d2137b1c77"
+    },
+    "netpyne/batch/utils.py": {
+      "historical": "6db0f26fe761b50c7a190f640f361e9835dbdd60bd096eb50746ebdca4c63144",
+      "upstream": "6db0f26fe761b50c7a190f640f361e9835dbdd60bd096eb50746ebdca4c63144"
+    },
+    "netpyne/batchtools/__init__.py": {
+      "historical": "d1945253bed6045d98faf941084bdb9172a57d2979a80aa861ab1477a86b0c43",
+      "upstream": "d1945253bed6045d98faf941084bdb9172a57d2979a80aa861ab1477a86b0c43"
+    },
+    "netpyne/batchtools/analysis.py": {
+      "historical": "c49d3a7af783f74d7caa5d326073d4a618998564c43f80bbf9bafa621f9dfd9e",
+      "upstream": "c49d3a7af783f74d7caa5d326073d4a618998564c43f80bbf9bafa621f9dfd9e"
+    },
+    "netpyne/batchtools/comm.py": {
+      "historical": "d5801befeff59d65300debc625f71271d6a78ef6826dc99d3d2f242f6b8ba7f5",
+      "upstream": "d5801befeff59d65300debc625f71271d6a78ef6826dc99d3d2f242f6b8ba7f5"
+    },
+    "netpyne/batchtools/evol.py": {
+      "historical": "37c156a024bbf8688d3bb33f6271f5e369076f2c80c2055bff1dc7613b5fa666",
+      "upstream": "37c156a024bbf8688d3bb33f6271f5e369076f2c80c2055bff1dc7613b5fa666"
+    },
+    "netpyne/batchtools/header.py": {
+      "historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "netpyne/batchtools/runners.py": {
+      "historical": "608aa049fe3055c7c56ff680325f8032246b5d2437c37525ddb6786334f06e25",
+      "upstream": "608aa049fe3055c7c56ff680325f8032246b5d2437c37525ddb6786334f06e25"
+    },
+    "netpyne/batchtools/search.py": {
+      "historical": "0a008fda5e23fec68126df53ee84caf8f98e161c1f09349f456d8e368a644054",
+      "upstream": "0a008fda5e23fec68126df53ee84caf8f98e161c1f09349f456d8e368a644054"
+    },
+    "netpyne/batchtools/submits.py": {
+      "historical": "5f7b94b3075866fe45197f44b3c42296d8d5a5a9ae13a6388c6ef80be53873cd",
+      "upstream": "5f7b94b3075866fe45197f44b3c42296d8d5a5a9ae13a6388c6ef80be53873cd"
+    },
+    "netpyne/cell/NML2Cell.py": {
+      "historical": "1465393752a4946904b26d7cae013cde7194a64dbbed610624a33221bb15fade",
+      "upstream": "1465393752a4946904b26d7cae013cde7194a64dbbed610624a33221bb15fade"
+    },
+    "netpyne/cell/NML2SpikeSource.py": {
+      "historical": "f191cc38b265c79725902994974d4a5165c3d362d2b9fa5d6c4d04ac52d542d9",
+      "upstream": "f191cc38b265c79725902994974d4a5165c3d362d2b9fa5d6c4d04ac52d542d9"
+    },
+    "netpyne/cell/__init__.py": {
+      "historical": "8d45f56b98cc9951ceb0fe724496a976d3ecedb26d93d10318f78640df09b5e4",
+      "upstream": "8d45f56b98cc9951ceb0fe724496a976d3ecedb26d93d10318f78640df09b5e4"
+    },
+    "netpyne/cell/cell.py": {
+      "historical": "8206da8c0d5bbfd2d9345fd943e942b3010ecd7e2eccee78bbcdd3ff5714fd0e",
+      "upstream": "8206da8c0d5bbfd2d9345fd943e942b3010ecd7e2eccee78bbcdd3ff5714fd0e"
+    },
+    "netpyne/cell/compartCell.py": {
+      "historical": "cc711b26724d834ba9cfa75a5a30641bc785c12c42e9ff65de35c64d3dfd088f",
+      "upstream": "fea3c95b3c2b800f47e027c3221f80e7368b9f332172ff57cd0886e058ad606a"
+    },
+    "netpyne/cell/inputs.py": {
+      "historical": "d3200591aa3082e8b7a473cb493951cb6f007d59d434f66367caba508d5e733e",
+      "upstream": "d3200591aa3082e8b7a473cb493951cb6f007d59d434f66367caba508d5e733e"
+    },
+    "netpyne/cell/pointCell.py": {
+      "historical": "0fc5f01fa6eab0419d880db64209ffddca9c10b3e1ecf8152112daa015b6d602",
+      "upstream": "eb5acf34be4446b1a63873b0b2fd9bb61b75aafd2aa61dd744027b883cb74665"
+    },
+    "netpyne/conversion/__init__.py": {
+      "historical": "b0f91921871796474fcc1e6e174c7698e9fda9aa33e03beacef3c7c84c41c349",
+      "upstream": "b0f91921871796474fcc1e6e174c7698e9fda9aa33e03beacef3c7c84c41c349"
+    },
+    "netpyne/conversion/excel.py": {
+      "historical": "65793fcc9cabaa81ace80a44e37f1a55b20877f241ef1f2b44b98b3186760156",
+      "upstream": "16a9ebc8058921a523aaa4ec900e33c7a4f93a9f2614670e915310f3263a0df2"
+    },
+    "netpyne/conversion/neuromlFormat.py": {
+      "historical": "9728432faac3e476bc010a846e7c60823002a439b4ba28adb43b9db2c164eadb",
+      "upstream": "9728432faac3e476bc010a846e7c60823002a439b4ba28adb43b9db2c164eadb"
+    },
+    "netpyne/conversion/neuronPyHoc.py": {
+      "historical": "8d6424438772f622576d4d7356b4ee5a3aad1216a8f4944a5117b35e522291a5",
+      "upstream": "8d6424438772f622576d4d7356b4ee5a3aad1216a8f4944a5117b35e522291a5"
+    },
+    "netpyne/conversion/pythonScript.py": {
+      "historical": "5a456eb8caba08e37f5d79fe67160dfc9dca9e75cb57d3ddbd2efce703a00eef",
+      "upstream": "5a456eb8caba08e37f5d79fe67160dfc9dca9e75cb57d3ddbd2efce703a00eef"
+    },
+    "netpyne/conversion/sonataImport.py": {
+      "historical": "ef489ccd245701c344b7b67ed3f43fb75d3d7d338f6411a63c727a894eed1eb4",
+      "upstream": "ef489ccd245701c344b7b67ed3f43fb75d3d7d338f6411a63c727a894eed1eb4"
+    },
+    "netpyne/metadata/__init__.py": {
+      "historical": "ad929acbd5fb2ed6a53f3e1ca727c4231bd8ac1bc2b5c8b7287f17b9e162f524",
+      "upstream": "ad929acbd5fb2ed6a53f3e1ca727c4231bd8ac1bc2b5c8b7287f17b9e162f524"
+    },
+    "netpyne/metadata/api.py": {
+      "historical": "a190202db5fd693868e7f223a74f815fd12e9f1a18516ec899d0565bcb44594b",
+      "upstream": "a190202db5fd693868e7f223a74f815fd12e9f1a18516ec899d0565bcb44594b"
+    },
+    "netpyne/metadata/metadata.py": {
+      "historical": "a4a02241bae4ba6a521c7b7f7b0b4e802e6f9900780e5eb52c054a653d9fe366",
+      "upstream": "a4a02241bae4ba6a521c7b7f7b0b4e802e6f9900780e5eb52c054a653d9fe366"
+    },
+    "netpyne/network/__init__.py": {
+      "historical": "1d01f656cea0db6c80477cad2156cebd4a914364ed34fe6f62645feb31560928",
+      "upstream": "1d01f656cea0db6c80477cad2156cebd4a914364ed34fe6f62645feb31560928"
+    },
+    "netpyne/network/conn.py": {
+      "historical": "ed4e31e5f3c2392a9f1264844125aba48e49936baba7acf4512836deed66e6b9",
+      "upstream": "6b04c7c99b75be5f219aee668f5928268a5c85fe5fe6a0ef27b521c625683707"
+    },
+    "netpyne/network/modify.py": {
+      "historical": "f9f7b05ac6be6ab17f470ce279398166ebfece340e973718caf548306fe4f5c3",
+      "upstream": "f9f7b05ac6be6ab17f470ce279398166ebfece340e973718caf548306fe4f5c3"
+    },
+    "netpyne/network/netrxd.py": {
+      "historical": "7f50d8efc39e3fbaf5e5293ad83838bd7eec07cc129ed2a9c01c7c4978544b84",
+      "upstream": "7f50d8efc39e3fbaf5e5293ad83838bd7eec07cc129ed2a9c01c7c4978544b84"
+    },
+    "netpyne/network/network.py": {
+      "historical": "46406bb75ab0c2a747404015b504b69c043e8337d46112f2c2ba8bcdfe4bb17f",
+      "upstream": "46406bb75ab0c2a747404015b504b69c043e8337d46112f2c2ba8bcdfe4bb17f"
+    },
+    "netpyne/network/pop.py": {
+      "historical": "ed7808c26222ac2c0e4bcb45b88768c4fbf531d8a7620c84790212822792b8e0",
+      "upstream": "ed7808c26222ac2c0e4bcb45b88768c4fbf531d8a7620c84790212822792b8e0"
+    },
+    "netpyne/network/shape.py": {
+      "historical": "8d4818683b394422b7546d0068e418d0eeebf8cd2be373b4c4f83e9982d47e06",
+      "upstream": "8d4818683b394422b7546d0068e418d0eeebf8cd2be373b4c4f83e9982d47e06"
+    },
+    "netpyne/network/stim.py": {
+      "historical": "ba14b81b6b213b4f499c27a8db87a442299159d101bdbf5891ec82a9f6a22903",
+      "upstream": "ba14b81b6b213b4f499c27a8db87a442299159d101bdbf5891ec82a9f6a22903"
+    },
+    "netpyne/network/subconn.py": {
+      "historical": "ca85e2c36f4ef89b770e63b9666432c7fa779814e1c7016096d7a6e292e13693",
+      "upstream": "ca85e2c36f4ef89b770e63b9666432c7fa779814e1c7016096d7a6e292e13693"
+    },
+    "netpyne/plotting/__init__.py": {
+      "historical": "c1af568211c742abf57b43ba5b75d43edaad36aba407d1f8bfd4c51ec226f9a1",
+      "upstream": "c1af568211c742abf57b43ba5b75d43edaad36aba407d1f8bfd4c51ec226f9a1"
+    },
+    "netpyne/plotting/plotCSD.py": {
+      "historical": "f3c8fb6a3e3c51c958a9ad42cda4c5fafba54e2e7e44ba9093ef0bc7b079cb29",
+      "upstream": "f3c8fb6a3e3c51c958a9ad42cda4c5fafba54e2e7e44ba9093ef0bc7b079cb29"
+    },
+    "netpyne/plotting/plotLFPLocations.py": {
+      "historical": "2f351f45790080e4b10215ae702d876d3847dd68e7e8ca953e2e9a1cdbdf0448",
+      "upstream": "2f351f45790080e4b10215ae702d876d3847dd68e7e8ca953e2e9a1cdbdf0448"
+    },
+    "netpyne/plotting/plotLFPPSD.py": {
+      "historical": "0c04ee9e441aebeeee9421551d2b7284e188e038ecfd7a5c6d5871859c77493d",
+      "upstream": "0c04ee9e441aebeeee9421551d2b7284e188e038ecfd7a5c6d5871859c77493d"
+    },
+    "netpyne/plotting/plotLFPSpectrogram.py": {
+      "historical": "f50cb6b7d02b43a6876897358d8a81567793f6508679263f49749d532abc5c31",
+      "upstream": "f50cb6b7d02b43a6876897358d8a81567793f6508679263f49749d532abc5c31"
+    },
+    "netpyne/plotting/plotLFPTimeSeries.py": {
+      "historical": "a76524e5fbe338bbcad2622e71420ad3c5f6cb1205020dfb79eb3bfb04a69144",
+      "upstream": "a76524e5fbe338bbcad2622e71420ad3c5f6cb1205020dfb79eb3bfb04a69144"
+    },
+    "netpyne/plotting/plotRaster.py": {
+      "historical": "fa56367f5a1fde80a5571178ba22374ec813ab6d9019997e5b6fd1ffbe425e80",
+      "upstream": "fa56367f5a1fde80a5571178ba22374ec813ab6d9019997e5b6fd1ffbe425e80"
+    },
+    "netpyne/plotting/plotShape.py": {
+      "historical": "de9e26fd849ee043b9c5006b01f29356aa24f36ad88631c8f4d0f365aaa31cf5",
+      "upstream": "de9e26fd849ee043b9c5006b01f29356aa24f36ad88631c8f4d0f365aaa31cf5"
+    },
+    "netpyne/plotting/plotSpikeFreq.py": {
+      "historical": "5f78208c211069a492af481aa58dca515e14008aaa894d4b089d4b55f7276928",
+      "upstream": "5f78208c211069a492af481aa58dca515e14008aaa894d4b089d4b55f7276928"
+    },
+    "netpyne/plotting/plotSpikeHist.py": {
+      "historical": "8b0894af879c89eb873e824d66db3202bad0e7c2af672f1e93c8c924df05a16f",
+      "upstream": "8b0894af879c89eb873e824d66db3202bad0e7c2af672f1e93c8c924df05a16f"
+    },
+    "netpyne/plotting/plotTimeSeries.py": {
+      "historical": "bd9b4a8b5d6194ab52053a396c4075f6f7cb327a0edf75252dac2818c9976809",
+      "upstream": "bd9b4a8b5d6194ab52053a396c4075f6f7cb327a0edf75252dac2818c9976809"
+    },
+    "netpyne/plotting/plotTimeSeriesPSD.py": {
+      "historical": "21e9e518543f17b7d1c17f1a78fdd203c3ee6bb81a277cfa616e001c8540ea48",
+      "upstream": "21e9e518543f17b7d1c17f1a78fdd203c3ee6bb81a277cfa616e001c8540ea48"
+    },
+    "netpyne/plotting/plotter.py": {
+      "historical": "ae3ddfbf0057248bc4317af4ccefbeaee71b125d212d910ce3c4fa2a901ac613",
+      "upstream": "ae3ddfbf0057248bc4317af4ccefbeaee71b125d212d910ce3c4fa2a901ac613"
+    },
+    "netpyne/sim/__init__.py": {
+      "historical": "65baf638e46e534cbc779cdab670250216a2ec6e4cf07b92f46c0f968bda6d29",
+      "upstream": "65baf638e46e534cbc779cdab670250216a2ec6e4cf07b92f46c0f968bda6d29"
+    },
+    "netpyne/sim/gather.py": {
+      "historical": "82ba6ccf72476ae5dd13044ef1760ba1928431d4a99b4268c53b71a9f0d0ab33",
+      "upstream": "82ba6ccf72476ae5dd13044ef1760ba1928431d4a99b4268c53b71a9f0d0ab33"
+    },
+    "netpyne/sim/load.py": {
+      "historical": "cc0b1557d942a2e9459fc2e9fc03e84d188563ac272b3c8263c85d4066cd798c",
+      "upstream": "cc0b1557d942a2e9459fc2e9fc03e84d188563ac272b3c8263c85d4066cd798c"
+    },
+    "netpyne/sim/run.py": {
+      "historical": "cf28156fe948ff5445eb028913d3e442f12f6a5a83104271d1bbac6b4fbbf60d",
+      "upstream": "d3afab7493bbb9cfce6b79938d87dd70938afd0c9bc7a98f30aec51da24d8298"
+    },
+    "netpyne/sim/save.py": {
+      "historical": "bc7ac4d0a035128f7d8aaea53ddc4cb00dc5f6dc5aa67302d1efd85d2a19ea92",
+      "upstream": "bc7ac4d0a035128f7d8aaea53ddc4cb00dc5f6dc5aa67302d1efd85d2a19ea92"
+    },
+    "netpyne/sim/setup.py": {
+      "historical": "8a142e1c24f1a2b56eb981c65353a85453152bbc66926fee52accdda313ad8cb",
+      "upstream": "344247ced2f2eaf37973584ef7b83cca4d06f79f295f54ea1d4ffe8e181a4760"
+    },
+    "netpyne/sim/utils.py": {
+      "historical": "ef29c22430c1782d01759f1385267d924386e8b31e0dd63fc38ce2c31d7cb72e",
+      "upstream": "ef29c22430c1782d01759f1385267d924386e8b31e0dd63fc38ce2c31d7cb72e"
+    },
+    "netpyne/sim/validate.py": {
+      "historical": "7fb8166b1b7d362f3a3bd1dc479e35f7225d1148051d2f7cf10bfc6990ab7806",
+      "upstream": "7fb8166b1b7d362f3a3bd1dc479e35f7225d1148051d2f7cf10bfc6990ab7806"
+    },
+    "netpyne/sim/validator.py": {
+      "historical": "d37f70b95e3fc9c24960846e95eca8dd9fa0c150a2c7ee04447e43343161c05d",
+      "upstream": "d37f70b95e3fc9c24960846e95eca8dd9fa0c150a2c7ee04447e43343161c05d"
+    },
+    "netpyne/sim/wrappers.py": {
+      "historical": "a04b66d95f56d4559c72c90512a93b979a7b002960f78c1a2c96bbbe4d3e91f8",
+      "upstream": "a04b66d95f56d4559c72c90512a93b979a7b002960f78c1a2c96bbbe4d3e91f8"
+    },
+    "netpyne/specs/__init__.py": {
+      "historical": "d05bbf7ae45f22d3f3ef57e9f252caa0ad12eb7bb3d34309f449ea957682e8fe",
+      "upstream": "d05bbf7ae45f22d3f3ef57e9f252caa0ad12eb7bb3d34309f449ea957682e8fe"
+    },
+    "netpyne/specs/dicts.py": {
+      "historical": "0e9260d7c4314eb100861ef41412949c843a151df36262f767d7d30a9a55596e",
+      "upstream": "0e9260d7c4314eb100861ef41412949c843a151df36262f767d7d30a9a55596e"
+    },
+    "netpyne/specs/netParams.py": {
+      "historical": "ecd76a6a0677b9f21991165e5fca4652f0484f8c9c5f19d53e9094fc76d9daec",
+      "upstream": "ecd76a6a0677b9f21991165e5fca4652f0484f8c9c5f19d53e9094fc76d9daec"
+    },
+    "netpyne/specs/simConfig.py": {
+      "historical": "c4c4d2fa3d7e1b45ad476a17d1e0e8af0eb4c0d732f60585033f5627da80e514",
+      "upstream": "4be734d763a3b0675cca2cfa0bee7737f00b2ec8aa6ad9ddaef5f7e1c2ddfef3"
+    },
+    "netpyne/specs/utils.py": {
+      "historical": "b6d6ba1b683d62ec2fa1ec9b5f0f9010b8bc7a480c3a8f7fe1913de5c2c8261f",
+      "upstream": "b6d6ba1b683d62ec2fa1ec9b5f0f9010b8bc7a480c3a8f7fe1913de5c2c8261f"
+    },
+    "netpyne/support/__init__.py": {
+      "historical": "dde5fba85bd985d57138746166c8df666efaf89efdc0954d55d7e1da723506c4",
+      "upstream": "dde5fba85bd985d57138746166c8df666efaf89efdc0954d55d7e1da723506c4"
+    },
+    "netpyne/support/bsmart.py": {
+      "historical": "d994488b8cfafcfcb2815dd66cc8e6a763e1203a5024bcb5883cce6d027a1e18",
+      "upstream": "d994488b8cfafcfcb2815dd66cc8e6a763e1203a5024bcb5883cce6d027a1e18"
+    },
+    "netpyne/support/csd.py": {
+      "historical": "157f844b14a7c008ca0293901d304bd2076559eac039e8fd567ba11dea207ef3",
+      "upstream": "157f844b14a7c008ca0293901d304bd2076559eac039e8fd567ba11dea207ef3"
+    },
+    "netpyne/support/filter.py": {
+      "historical": "1af50cfb74dd3fa6ada4638a65ce80f25cc86398378f16b17c93d640f0f31c64",
+      "upstream": "1af50cfb74dd3fa6ada4638a65ce80f25cc86398378f16b17c93d640f0f31c64"
+    },
+    "netpyne/support/morlet.py": {
+      "historical": "9dbf827ba44700bb1fcf28dee4ad2df33e65951ea823ae96c6ff17b3806443e0",
+      "upstream": "9dbf827ba44700bb1fcf28dee4ad2df33e65951ea823ae96c6ff17b3806443e0"
+    },
+    "netpyne/support/morphology.py": {
+      "historical": "0bde2136145948fce4bb6e63c369b61a712916bef1a43795e300ce024b198a69",
+      "upstream": "0bde2136145948fce4bb6e63c369b61a712916bef1a43795e300ce024b198a69"
+    },
+    "netpyne/support/nml_reader.py": {
+      "historical": "6797ea6517532e43a7a82a18c4e1cfe8f081a259e1ca8d5e70c7cadc0dfc3908",
+      "upstream": "6797ea6517532e43a7a82a18c4e1cfe8f081a259e1ca8d5e70c7cadc0dfc3908"
+    },
+    "netpyne/support/recxelectrode.py": {
+      "historical": "08371c62dff9233decdbee5eeb7a8dc7f633f4f7f9476d959e2cf4bf0a82ae97",
+      "upstream": "08371c62dff9233decdbee5eeb7a8dc7f633f4f7f9476d959e2cf4bf0a82ae97"
+    },
+    "netpyne/support/scalebar.py": {
+      "historical": "b6d5185e858cb50248bf76a8786e077c03e4b16013414dd370cd82c0740b10ed",
+      "upstream": "b6d5185e858cb50248bf76a8786e077c03e4b16013414dd370cd82c0740b10ed"
+    },
+    "netpyne/support/stackedBarGraph.py": {
+      "historical": "556f6cc37b87923903ceef7698acd177529dea04be4c6c37c3c396c89210654c",
+      "upstream": "556f6cc37b87923903ceef7698acd177529dea04be4c6c37c3c396c89210654c"
+    },
+    "netpyne/tests/__init__.py": {
+      "historical": "aa1293b53512fcb64666c30244e77a381a51e000e27097217817df8c0afec2ee",
+      "upstream": "aa1293b53512fcb64666c30244e77a381a51e000e27097217817df8c0afec2ee"
+    },
+    "netpyne/tests/checks.py": {
+      "historical": "235e781f990661ecbe841082cc59256af3d5e8e147b20c59d02cfede13e9b8df",
+      "upstream": "235e781f990661ecbe841082cc59256af3d5e8e147b20c59d02cfede13e9b8df"
+    },
+    "netpyne/tests/tests.py": {
+      "historical": "71fdd6a143302e02211a7ef506e31387b1d4274d0b104bd1502d5ef2bf581dc6",
+      "upstream": "71fdd6a143302e02211a7ef506e31387b1d4274d0b104bd1502d5ef2bf581dc6"
+    },
+    "netpyne/tests/validate_tests.py": {
+      "historical": "c1b9083ee6333f67d1c5e2b5093697e6759123474925a4a6b937fb1d0ecb7675",
+      "upstream": "c1b9083ee6333f67d1c5e2b5093697e6759123474925a4a6b937fb1d0ecb7675"
+    }
+  },
+  "overlays": [
+    "netpyne/batch/batch.py",
+    "netpyne/cell/compartCell.py",
+    "netpyne/cell/pointCell.py",
+    "netpyne/conversion/excel.py",
+    "netpyne/network/conn.py",
+    "netpyne/sim/run.py",
+    "netpyne/sim/setup.py",
+    "netpyne/specs/simConfig.py"
+  ],
+  "upstream_wheel_sha256": "8c0798bbbc421e8c32737f7c08a85ccbaed91852a2211d03d8b0d2ff263229dc",
+  "version": "1.0.7"
+}

@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "tests": 15,
+  "skipped": 0,
+  "source": "analysis/disc_jne/tests/test_disc_jne.py",
+  "external_preserved_products_alias": "audit_reproduced",
+  "note": "Existing test suite run with DISC_JNE_REPRODUCED_ROOT; all comparisons passed. No new full-pool analysis."
+}

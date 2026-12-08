@@ -1,0 +1,60 @@
+{
+  "name": "compact-model",
+  "format_version": 1,
+  "baseline_science_commit": "8e1bea2f3f137e18fadb0c45cfb9577c67dcee76",
+  "directories": [
+    "model/",
+    "legacy/model/",
+    "legacy/dependency_overlays/",
+    "configs/",
+    "reference/saved_configs/",
+    "data/figures/peak1/"
+  ],
+  "files": [
+    "run.py",
+    "CITATION.md",
+    "LICENSE",
+    "LICENSE_INFORMATION.md",
+    "reference/peak_trial_1_reference.npz",
+    "reference/reference_identity.json",
+    "environment/README.md",
+    "environment/environment.yml",
+    "environment/NETPYNE_LICENSE.txt",
+    "environment/netpyne_source_manifest.json",
+    "environment/compiler-gcc11-pinned-solve.json",
+    "verification/MODEL_SOURCE_INVENTORY.json",
+    "verification/MODEL_RELEASE_HASHES.json",
+    "verification/MODEL_PORTABILITY.diff",
+    "verification/MECHANISM_REGISTRATION_ORDER.json",
+    "verification/RESOLVED_CONFIGURATIONS.json",
+    "data/figures/scripts/render_source_rebuild.py",
+    "tools/bootstrap_runtime.py",
+    "tools/compile_mechanisms.py",
+    "tools/prepare_compiler.py",
+    "tools/probe_configurations.py",
+    "tools/release_support.py",
+    "tools/validate_output.py",
+    "tools/compare_reference.py",
+    "tools/export_uth.py",
+    "tools/validate_uth.py"
+  ],
+  "overrides": {
+    "README.md": "modeldb/compact/README.md",
+    "readme.html": "modeldb/compact/readme.html",
+    "PROVENANCE.md": "modeldb/compact/PROVENANCE.md",
+    "REPRODUCIBILITY.md": "modeldb/compact/REPRODUCIBILITY.md",
+    "docs/RUNNING.md": "modeldb/compact/RUNNING.md",
+    "FIGURES.md": "modeldb/compact/FIGURES.md",
+    "tools/validate_compact.py": "modeldb/compact/validate_compact.py",
+    "tools/verify_compact.py": "modeldb/compact/verify_compact.py"
+  },
+  "excluded_components": [
+    "Precomputed Figure 2 inputs and renderers",
+    "Figure 3 precomputed population analysis and renderers",
+    "Full analysis/disc_jne workflow and offline figure tests",
+    "Maintainer build tools and full-package documentation",
+    "Unused replay_lfp_crop.npz diagnostic array",
+    "Compiled libraries, installed environments and simulation outputs"
+  ],
+  "scope": "Self-contained model source and reference LFP example; installed dependencies and compiler downloads remain installation prerequisites."
+}

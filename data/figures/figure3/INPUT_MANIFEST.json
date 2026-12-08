@@ -1,0 +1,76 @@
+{
+  "classification": "CURATED_HISTORICAL_FIGURE3_RENDER_INPUTS",
+  "new_simulation_results_used": false,
+  "entries": {
+    "source/fig3.py": {
+      "sha256": "8f3364431a4a7a78389bccfcdf0ec214b1bd84752192a83142a4958c764ef0f2",
+      "source": "A1-disc-jne-replay-forensics/publication/disc_jne/analysis/disc_jne/fig3.py",
+      "kind": "unchanged_render_source"
+    },
+    "source/common.py": {
+      "sha256": "8baa8d37b76d5582f5bca4a22971f3bf65bcf82a25bc1eaa545924d3b1871287",
+      "source": "A1-disc-jne-replay-forensics/publication/disc_jne/analysis/disc_jne/common.py",
+      "kind": "unchanged_render_source"
+    },
+    "source/config.py": {
+      "sha256": "2b89208b18342b6cbfa6c03f039fc4b2e3af725f193e61c982fd6a08872a9f33",
+      "source": "A1-disc-jne-replay-forensics/publication/disc_jne/analysis/disc_jne/config.py",
+      "kind": "unchanged_render_source"
+    },
+    "inputs/B_LFP/figure3_panel_B_summary_0_25ms.csv": {
+      "sha256": "178ee23cd47d706c29836d4b190af401123a248c6d8b7efa3f213ca8ae68e5d9",
+      "source": "reproduced/figure3_panels/B_LFP/figure3_panel_B_summary_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/B_LFP/figure3_panel_B_trial_percentages_0_25ms.csv": {
+      "sha256": "4d6399dfdea8599eada00f3dda7dda0b8812ece49e1ecd336d861be7fd47ee9c",
+      "source": "reproduced/figure3_panels/B_LFP/figure3_panel_B_trial_percentages_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/B_LFP/figure3_panel_B_trial_raw_after_baseline_0_25ms.csv": {
+      "sha256": "544bb094c3f8c9dc9dfd2b24cff2d30757390545b2fc24e25014204a3c87ed71",
+      "source": "reproduced/figure3_panels/B_LFP/figure3_panel_B_trial_raw_after_baseline_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/C_CSD/figure3_panel_C_summary_0_25ms.csv": {
+      "sha256": "3eb73be9fd1eb96fbece1b48caec503cca4e9118175dab4177ea766dbcc3294e",
+      "source": "reproduced/figure3_panels/C_CSD/figure3_panel_C_summary_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/C_CSD/figure3_panel_C_trial_percentages_0_25ms.csv": {
+      "sha256": "dde74c4f5e4ef339316f78d741d09b5bbb265162413b5b6e339d0e84f070dabb",
+      "source": "reproduced/figure3_panels/C_CSD/figure3_panel_C_trial_percentages_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/C_CSD/figure3_panel_C_trial_raw_after_baseline_0_25ms.csv": {
+      "sha256": "453e9ac4c5eee8e9d57dcffe04b9099fa189d02d1f697cea4bd9c7046c7bdef7",
+      "source": "reproduced/figure3_panels/C_CSD/figure3_panel_C_trial_raw_after_baseline_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/D_MUA/figure3_panel_D_summary_0_25ms.csv": {
+      "sha256": "f267559371de37505340445c3e9b6b93d032aefde0ae47d2156e2a7467e49a25",
+      "source": "reproduced/figure3_panels/D_MUA/figure3_panel_D_summary_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/D_MUA/figure3_panel_D_trial_percentages_0_25ms.csv": {
+      "sha256": "89956d57c4c268eb7859cdb4fa077e4d9f14134ae4ddf494a36c3d7abc380fbc",
+      "source": "reproduced/figure3_panels/D_MUA/figure3_panel_D_trial_percentages_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/D_MUA/figure3_panel_D_trial_raw_mua_envelope_0_25ms.csv": {
+      "sha256": "9bc47f03acdf27bae93a133759a233e227321c4622405ada23a7e25f12d0a345",
+      "source": "reproduced/figure3_panels/D_MUA/figure3_panel_D_trial_raw_mua_envelope_0_25ms.csv",
+      "kind": "preserved_reproduced_numerical_table"
+    },
+    "inputs/fig3_method.json": {
+      "sha256": "85bc434b4fe7782d4dffc0f174dd4d8351b69ed2fcd0b6c0c2f859c7aa454f59",
+      "source": "reproduced/fig3_method.json",
+      "kind": "historical_reproduction_provenance"
+    },
+    "inputs/fig3_input_hashes.txt": {
+      "sha256": "26cb87fcc4356886542bb2e0e2406e5db0e635bd8eaffccf9ee0080e3327c146",
+      "source": "reproduced/fig3_input_hashes.txt",
+      "kind": "historical_reproduction_provenance"
+    }
+  }
+}
